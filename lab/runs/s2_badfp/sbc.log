@@ -1,0 +1,30 @@
+[1796594519.605958] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63]: [control] Received command 'offer' from 127.0.0.1:34061
+[1796594519.606039] NOTICE: [a1093c73-f46e-4b6b-82cd-dcb076794f63]: [core] Creating new call
+[1796594519.607565] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63]: [control] Replying to 'offer' from 127.0.0.1:34061 (elapsed time 0.001586 sec)
+[1796594519.610069] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63]: [control] Received command 'answer' from 127.0.0.1:53818
+[1796594519.610817] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63]: [control] Replying to 'answer' from 127.0.0.1:53818 (elapsed time 0.000733 sec)
+[1796594519.611967] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30852]: [ice] ICE negotiated: peer for component 1 is 172.30.1.10:10248
+[1796594519.611972] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30852]: [ice] ICE negotiated: local interface 172.30.1.21
+[1796594519.613390] WARNING: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30852]: [crypto] DTLS: Peer certificate rejected - fingerprint mismatch
+[1796594519.613406] ERR: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30852]: [crypto] DTLS error: 1 (certificate verify failed)
+[1796594519.613408] ERR: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30852]: [srtp] DTLS error on local port 30852
+[1796594519.632682] ERR: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30852]: [srtp] SRTP output wanted, but no crypto suite was negotiated
+[1796594519.637030] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30853]: [ice] ICE negotiated: peer for component 1 is 172.30.1.10:10248
+[1796594519.637042] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30853]: [ice] ICE negotiated: local interface 172.30.1.21
+[1796594519.646292] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30853]: [ice] ICE negotiated: peer for component 1 is 172.30.1.10:10248
+[1796594519.646305] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30853]: [ice] ICE negotiated: local interface 172.30.1.21
+[1796594520.130809] ERR: [a1093c73-f46e-4b6b-82cd-dcb076794f63/6c327113-f77c-4571-ad41-09e39e1385aa/1 port 30626]: [srtp] SRTP output wanted, but no crypto suite was negotiated
+[1796594520.612971] WARNING: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30853]: [crypto] DTLS: Peer certificate rejected - fingerprint mismatch
+[1796594520.613013] ERR: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30853]: [crypto] DTLS error: 1 (certificate verify failed)
+[1796594520.613016] ERR: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30853]: [srtp] DTLS error on local port 30853
+[1796594523.010714] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63/6c327113-f77c-4571-ad41-09e39e1385aa/1 port 30626]: [core] Confirmed peer address as 172.30.2.30:10438
+[1796594523.012564] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30852]: [core] Confirmed peer address as 172.30.1.10:10248
+[1796594524.632399] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30853]: [core] Confirmed peer address as 172.30.1.10:10249
+[1796594524.632475] ERR: [a1093c73-f46e-4b6b-82cd-dcb076794f63/23a21128-362f-46db-9e76-b94660b25379/1 port 30853]: [rtcp] SRTCP output wanted, but no crypto suite was negotiated
+[1796594525.130095] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63/6c327113-f77c-4571-ad41-09e39e1385aa/1 port 30627]: [core] Confirmed peer address as 172.30.2.30:10439
+[1796594525.130148] ERR: [a1093c73-f46e-4b6b-82cd-dcb076794f63/6c327113-f77c-4571-ad41-09e39e1385aa/1 port 30627]: [rtcp] SRTCP output wanted, but no crypto suite was negotiated
+[1796594531.441967] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63]: [control] Received command 'delete' from 127.0.0.1:34061
+[1796594531.442032] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63]: [core] Scheduling deletion of call branch '23a21128-362f-46db-9e76-b94660b25379' (via-branch '') in 30 seconds
+[1796594531.442035] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63]: [core] Scheduling deletion of call branch '6c327113-f77c-4571-ad41-09e39e1385aa' (via-branch '') in 30 seconds
+[1796594531.442037] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63]: [core] Scheduling deletion of entire call in 30 seconds
+[1796594531.442047] INFO: [a1093c73-f46e-4b6b-82cd-dcb076794f63]: [control] Replying to 'delete' from 127.0.0.1:34061 (elapsed time 0.000062 sec)

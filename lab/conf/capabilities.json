@@ -1,0 +1,107 @@
+{
+ "_comment": "Settings-audit table for the lab (Approach 1 of the no-call-data doc): what each answering endpoint accepts. Mirrors lab/conf/sbc/pjsip.conf.",
+ "wa-sdes": {
+  "codecs": [
+   "OPUS",
+   "PCMU"
+  ],
+  "srtp_modes": [
+   "sdes"
+  ],
+  "crypto_suites": [
+   "AES_CM_128_HMAC_SHA1_80",
+   "AES_CM_128_HMAC_SHA1_32"
+  ]
+ },
+ "wa-dtls": {
+  "codecs": [
+   "OPUS",
+   "PCMU"
+  ],
+  "srtp_modes": [
+   "dtls"
+  ]
+ },
+ "wa-plain": {
+  "codecs": [
+   "OPUS",
+   "PCMU"
+  ],
+  "srtp_modes": [
+   "none"
+  ]
+ },
+ "wa-g711only": {
+  "codecs": [
+   "PCMU",
+   "PCMA"
+  ],
+  "srtp_modes": [
+   "none"
+  ]
+ },
+ "wa-nolatch": {
+  "codecs": [
+   "OPUS",
+   "PCMU"
+  ],
+  "srtp_modes": [
+   "sdes"
+  ],
+  "crypto_suites": [
+   "AES_CM_128_HMAC_SHA1_80",
+   "AES_CM_128_HMAC_SHA1_32"
+  ]
+ },
+ "wa-silent": {
+  "codecs": [
+   "PCMU"
+  ],
+  "srtp_modes": [
+   "none"
+  ]
+ },
+ "wa-sipp": {
+  "codecs": [
+   "PCMU"
+  ],
+  "srtp_modes": [
+   "none"
+  ]
+ },
+ "agent": {
+  "codecs": [
+   "PCMU"
+  ],
+  "srtp_modes": [
+   "none"
+  ]
+ },
+ "wa-nodtmf": {
+  "codecs": [
+   "OPUS",
+   "PCMU"
+  ],
+  "srtp_modes": [
+   "sdes"
+  ],
+  "crypto_suites": [
+   "AES_CM_128_HMAC_SHA1_80",
+   "AES_CM_128_HMAC_SHA1_32"
+  ],
+  "dtmf": "inband"
+ },
+ "wa-early": {
+  "codecs": [
+   "OPUS",
+   "PCMU"
+  ],
+  "srtp_modes": [
+   "sdes"
+  ],
+  "crypto_suites": [
+   "AES_CM_128_HMAC_SHA1_80",
+   "AES_CM_128_HMAC_SHA1_32"
+  ]
+ }
+}

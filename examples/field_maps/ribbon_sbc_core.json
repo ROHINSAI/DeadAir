@@ -1,0 +1,18 @@
+{
+  "_comment": "Field map for sipdiag's Ribbon SBC Core adapter. Ribbon CDRs are positional CSV and positions differ by release. Replace each number with the 1-based column of that field in YOUR release (see 'CDR Field Descriptions' for your SBC Core release on Ribbon's documentation portal). The numbers below only match examples/cdr/ribbon_stop.csv, a made-up sample, and are NOT Ribbon's real positions. Set a field to null if your CDR does not have it.",
+  "stop_record_value": "STOP",
+  "record_type": 1,
+  "call_id_ingress": 2,
+  "call_id_egress": 3,
+  "duration_s": 4,
+  "sip_status": 5,
+  "disconnect_cause_q850": 6,
+  "ingress_packets_received": 7,
+  "ingress_packets_sent": 8,
+  "ingress_packets_lost": 9,
+  "ingress_jitter_ms": 10,
+  "egress_packets_received": 11,
+  "egress_packets_sent": 12,
+  "egress_packets_lost": 13,
+  "egress_jitter_ms": 14
+}

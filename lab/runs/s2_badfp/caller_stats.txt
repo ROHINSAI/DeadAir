@@ -1,0 +1,9 @@
+
+                                             ...........Receive......... .........Transmit..........
+ BridgeId ChannelId ........ UpTime.. Codec.   Count    Lost Pct  Jitter   Count    Lost Pct  Jitter RTT....
+ ===========================================================================================================
+
+          kam-dtls-00000018  00:00:11 ulaw        0       1    0   0.000    541       0    0   0.000   0.000
+
+Objects found: 1
+

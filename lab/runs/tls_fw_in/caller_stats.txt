@@ -1,0 +1,9 @@
+
+                                             ...........Receive......... .........Transmit..........
+ BridgeId ChannelId ........ UpTime.. Codec.   Count    Lost Pct  Jitter   Count    Lost Pct  Jitter RTT....
+ ===========================================================================================================
+
+          sbc-tls-00000014   00:00:11 opus      525       0    0   0.000    550       0    0   0.000   0.000
+
+Objects found: 1
+

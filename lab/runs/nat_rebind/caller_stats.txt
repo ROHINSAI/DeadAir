@@ -1,0 +1,9 @@
+
+                                             ...........Receive......... .........Transmit..........
+ BridgeId ChannelId ........ UpTime.. Codec.   Count    Lost Pct  Jitter   Count    Lost Pct  Jitter RTT....
+ ===========================================================================================================
+
+          kam-sdes-0000000e  00:00:11 opus      290       0    0   0.000    549       0    0   0.000   0.001
+
+Objects found: 1
+

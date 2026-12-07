@@ -1,0 +1,253 @@
+[2026-12-06 21:53:43.111] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (1276 bytes) from UDP:172.30.1.5:5060 --->
+INVITE sip:badkey@172.30.1.5:5060 SIP/2.0
+Record-Route: <sip:172.30.1.5;lr=on;ftag=40f298ab-5c09-4733-b7bc-412814b8cbc4>
+Via: SIP/2.0/UDP 172.30.1.5;branch=z9hG4bK57b1.eff9d7e90be861a49fbb49f7eec534db.0
+Via: SIP/2.0/UDP 172.30.1.10:5060;received=172.30.1.10;rport=5060;branch=z9hG4bKPjda9840d8-3077-4b06-87a1-478169a1b927
+From: "Anonymous" <sip:anonymous@anonymous.invalid>;tag=40f298ab-5c09-4733-b7bc-412814b8cbc4
+To: <sip:badkey@172.30.1.5>
+Contact: <sip:asterisk@172.30.1.10:5060>
+Call-ID: 5a25540e-329e-44ec-8a11-3e942099db4f
+CSeq: 21367 INVITE
+Allow: OPTIONS, REGISTER, SUBSCRIBE, NOTIFY, PUBLISH, INVITE, ACK, BYE, CANCEL, UPDATE, PRACK, MESSAGE, INFO, REFER
+Supported: 100rel, timer, replaces, norefersub, histinfo
+Session-Expires: 1800
+Min-SE: 90
+Max-Forwards: 69
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Type: application/sdp
+Content-Length:   350
+X-Lab-Profile: sdes
+
+v=0
+o=- 1515889706 1515889706 IN IP4 172.30.1.10
+s=Asterisk
+c=IN IP4 172.30.1.10
+t=0 0
+m=audio 10784 RTP/SAVP 107 0 101
+a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:QQ1cEHmefLaDjg5uHaFlFa/NdzHjT6eaSYhpmhwf
+a=rtpmap:107 opus/48000/2
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=fmtp:101 0-16
+a=ptime:20
+a=maxptime:60
+a=sendrecv
+
+[2026-12-06 21:53:43.111] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (607 bytes) to UDP:172.30.1.5:5060 --->
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 172.30.1.5;rport=5060;received=172.30.1.5;branch=z9hG4bK57b1.eff9d7e90be861a49fbb49f7eec534db.0
+Via: SIP/2.0/UDP 172.30.1.10:5060;rport=5060;received=172.30.1.10;branch=z9hG4bKPjda9840d8-3077-4b06-87a1-478169a1b927
+Record-Route: <sip:172.30.1.5:5060;lr;ftag=40f298ab-5c09-4733-b7bc-412814b8cbc4>
+Call-ID: 5a25540e-329e-44ec-8a11-3e942099db4f
+From: "Anonymous" <sip:anonymous@anonymous.invalid>;tag=40f298ab-5c09-4733-b7bc-412814b8cbc4
+To: <sip:badkey@172.30.1.5>
+CSeq: 21367 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:53:43.114] VERBOSE[1890][C-0000000e] pbx.c: Executing [badkey@from-wa:1] NoOp("PJSIP/wa-sdes-00000019", "NET01 inbound 5a25540e-329e-44ec-8a11-3e942099db4f") in new stack
+[2026-12-06 21:53:43.114] VERBOSE[1890][C-0000000e] pbx.c: Executing [badkey@from-wa:2] Dial("PJSIP/wa-sdes-00000019", "PJSIP/agent,30,b(sbc-hdr^addhdr^1(5a25540e-329e-44ec-8a11-3e942099db4f))") in new stack
+[2026-12-06 21:53:43.115] VERBOSE[1890][C-0000000e] app_stack.c: PJSIP/agent-0000001a Internal Gosub(sbc-hdr,addhdr,1(5a25540e-329e-44ec-8a11-3e942099db4f)) start
+[2026-12-06 21:53:43.115] VERBOSE[1890][C-0000000e] pbx.c: Executing [addhdr@sbc-hdr:1] Set("PJSIP/agent-0000001a", "PJSIP_HEADER(add,X-Orig-Call-ID)=5a25540e-329e-44ec-8a11-3e942099db4f") in new stack
+[2026-12-06 21:53:43.115] VERBOSE[1890][C-0000000e] pbx.c: Executing [addhdr@sbc-hdr:2] Return("PJSIP/agent-0000001a", "") in new stack
+[2026-12-06 21:53:43.115] VERBOSE[1890][C-0000000e] app_stack.c: Spawn extension (from-agent, badkey, 1) exited non-zero on 'PJSIP/agent-0000001a'
+[2026-12-06 21:53:43.115] VERBOSE[1890][C-0000000e] app_stack.c: PJSIP/agent-0000001a Internal Gosub(sbc-hdr,addhdr,1(5a25540e-329e-44ec-8a11-3e942099db4f)) complete GOSUB_RETVAL=
+[2026-12-06 21:53:43.116] VERBOSE[1890][C-0000000e] app_dial.c: Called PJSIP/agent
+[2026-12-06 21:53:43.117] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP request (997 bytes) to UDP:172.30.2.30:5060 --->
+INVITE sip:agent@172.30.2.30:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport;branch=z9hG4bKPj1a8c089e-ce62-421d-a27b-cb61dbe9ef88
+From: "Anonymous" <sip:anonymous@172.30.2.20>;tag=6a17c57e-e7c4-43f0-b7e0-768d6188c334
+To: <sip:agent@172.30.2.30>
+Contact: <sip:asterisk@172.30.2.20:5060>
+Call-ID: 78c756bf-1d43-4c94-a4f7-ad1613bb4909
+CSeq: 19739 INVITE
+Allow: OPTIONS, REGISTER, SUBSCRIBE, NOTIFY, PUBLISH, INVITE, ACK, BYE, CANCEL, UPDATE, PRACK, MESSAGE, INFO, REFER
+Supported: 100rel, timer, replaces, norefersub, histinfo
+Session-Expires: 1800
+Min-SE: 90
+X-Orig-Call-ID: 5a25540e-329e-44ec-8a11-3e942099db4f
+Max-Forwards: 70
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Type: application/sdp
+Content-Length:   233
+
+v=0
+o=- 242953482 242953482 IN IP4 172.30.2.20
+s=Asterisk
+c=IN IP4 172.30.2.20
+t=0 0
+m=audio 10558 RTP/AVP 0 101
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=fmtp:101 0-16
+a=ptime:20
+a=maxptime:140
+a=sendrecv
+
+[2026-12-06 21:53:43.118] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP response (405 bytes) from UDP:172.30.2.30:5060 --->
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport=5060;received=172.30.2.20;branch=z9hG4bKPj1a8c089e-ce62-421d-a27b-cb61dbe9ef88
+Call-ID: 78c756bf-1d43-4c94-a4f7-ad1613bb4909
+From: "Anonymous" <sip:anonymous@172.30.2.20>;tag=6a17c57e-e7c4-43f0-b7e0-768d6188c334
+To: <sip:agent@172.30.2.30>
+CSeq: 19739 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:53:43.119] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP response (960 bytes) from UDP:172.30.2.30:5060 --->
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport=5060;received=172.30.2.20;branch=z9hG4bKPj1a8c089e-ce62-421d-a27b-cb61dbe9ef88
+Call-ID: 78c756bf-1d43-4c94-a4f7-ad1613bb4909
+From: "Anonymous" <sip:anonymous@172.30.2.20>;tag=6a17c57e-e7c4-43f0-b7e0-768d6188c334
+To: <sip:agent@172.30.2.30>;tag=39572dfa-bfa0-4218-8eb2-83e2307892e0
+CSeq: 19739 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Contact: <sip:172.30.2.30:5060>
+Allow: OPTIONS, REGISTER, SUBSCRIBE, NOTIFY, PUBLISH, INVITE, ACK, BYE, CANCEL, UPDATE, PRACK, MESSAGE, INFO, REFER
+Supported: 100rel, timer, replaces, norefersub
+Session-Expires: 1800;refresher=uac
+Require: timer
+Content-Type: application/sdp
+Content-Length:   233
+
+v=0
+o=- 242953482 242953484 IN IP4 172.30.2.30
+s=Asterisk
+c=IN IP4 172.30.2.30
+t=0 0
+m=audio 10828 RTP/AVP 0 101
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=fmtp:101 0-16
+a=ptime:20
+a=maxptime:140
+a=sendrecv
+
+[2026-12-06 21:53:43.119] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP request (453 bytes) to UDP:172.30.2.30:5060 --->
+ACK sip:172.30.2.30:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport;branch=z9hG4bKPj239c3a76-cf58-4840-88b6-eb07963a2cec
+From: "Anonymous" <sip:anonymous@172.30.2.20>;tag=6a17c57e-e7c4-43f0-b7e0-768d6188c334
+To: <sip:agent@172.30.2.30>;tag=39572dfa-bfa0-4218-8eb2-83e2307892e0
+Call-ID: 78c756bf-1d43-4c94-a4f7-ad1613bb4909
+CSeq: 19739 ACK
+Max-Forwards: 70
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:53:43.119] VERBOSE[1890][C-0000000e] app_dial.c: PJSIP/agent-0000001a answered PJSIP/wa-sdes-00000019
+[2026-12-06 21:53:43.120] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (1279 bytes) to UDP:172.30.1.5:5060 --->
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 172.30.1.5;rport=5060;received=172.30.1.5;branch=z9hG4bK57b1.eff9d7e90be861a49fbb49f7eec534db.0
+Via: SIP/2.0/UDP 172.30.1.10:5060;rport=5060;received=172.30.1.10;branch=z9hG4bKPjda9840d8-3077-4b06-87a1-478169a1b927
+Record-Route: <sip:172.30.1.5:5060;lr;ftag=40f298ab-5c09-4733-b7bc-412814b8cbc4>
+Call-ID: 5a25540e-329e-44ec-8a11-3e942099db4f
+From: "Anonymous" <sip:anonymous@anonymous.invalid>;tag=40f298ab-5c09-4733-b7bc-412814b8cbc4
+To: <sip:badkey@172.30.1.5>;tag=bd1d7729-ed6f-4a00-8dcc-5b1d66980675
+CSeq: 21367 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Contact: <sip:172.30.1.20:5060>
+Allow: OPTIONS, REGISTER, SUBSCRIBE, NOTIFY, PUBLISH, INVITE, ACK, BYE, CANCEL, UPDATE, PRACK, MESSAGE, INFO, REFER
+Supported: 100rel, timer, replaces, norefersub
+Session-Expires: 1800;refresher=uac
+Require: timer
+Content-Type: application/sdp
+Content-Length:   350
+
+v=0
+o=- 1515889706 1515889708 IN IP4 172.30.1.20
+s=Asterisk
+c=IN IP4 172.30.1.20
+t=0 0
+m=audio 10856 RTP/SAVP 107 0 101
+a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:azkmb4Ee88+uYl3S9w87Dlek0FBykdfxRa0cPKhh
+a=rtpmap:107 opus/48000/2
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=fmtp:101 0-16
+a=ptime:20
+a=maxptime:60
+a=sendrecv
+
+[2026-12-06 21:53:43.120] VERBOSE[1891][C-0000000e] bridge_channel.c: Channel PJSIP/agent-0000001a joined 'simple_bridge' basic-bridge <33eacee1-d662-42c7-9a02-d0ce0a01b49f>
+[2026-12-06 21:53:43.120] VERBOSE[1890][C-0000000e] bridge_channel.c: Channel PJSIP/wa-sdes-00000019 joined 'simple_bridge' basic-bridge <33eacee1-d662-42c7-9a02-d0ce0a01b49f>
+[2026-12-06 21:53:43.122] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (568 bytes) from UDP:172.30.1.5:5060 --->
+ACK sip:172.30.1.20:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.1.5;branch=z9hG4bK57b1.725e6c633eccce3ee2d6e0fa8d77165d.0
+Via: SIP/2.0/UDP 172.30.1.10:5060;received=172.30.1.10;rport=5060;branch=z9hG4bKPj9ea8a43e-c5c6-41a0-913d-67eb0a0c839e
+From: "Anonymous" <sip:anonymous@anonymous.invalid>;tag=40f298ab-5c09-4733-b7bc-412814b8cbc4
+To: <sip:badkey@172.30.1.5>;tag=bd1d7729-ed6f-4a00-8dcc-5b1d66980675
+Call-ID: 5a25540e-329e-44ec-8a11-3e942099db4f
+CSeq: 21367 ACK
+Max-Forwards: 69
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:53:43.322] VERBOSE[1890][C-0000000e] res_srtp.c: SRTP unprotect failed on SSRC 1520946145 because of authentication failure 10
+[2026-12-06 21:53:46.322] VERBOSE[1890][C-0000000e] res_srtp.c: SRTP unprotect failed on SSRC 1520946145 because of authentication failure 160
+[2026-12-06 21:53:48.142] VERBOSE[1890][C-0000000e] res_srtp.c: SRTCP unprotect failed on SSRC 1520946145 because of authentication failure
+[2026-12-06 21:53:49.322] VERBOSE[1890][C-0000000e] res_srtp.c: SRTP unprotect failed on SSRC 1520946145 because of authentication failure 160
+[2026-12-06 21:53:52.322] VERBOSE[1890][C-0000000e] res_srtp.c: SRTP unprotect failed on SSRC 1520946145 because of authentication failure 160
+[2026-12-06 21:53:53.142] VERBOSE[1890][C-0000000e] res_srtp.c: SRTCP unprotect failed on SSRC 1520946145 because of authentication failure
+[2026-12-06 21:53:53.957] VERBOSE[20] asterisk.c: Remote UNIX connection
+[2026-12-06 21:53:53.957] VERBOSE[1900] asterisk.c: Remote UNIX connection disconnected
+[2026-12-06 21:53:54.964] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (591 bytes) from UDP:172.30.1.5:5060 --->
+BYE sip:172.30.1.20:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.1.5;branch=z9hG4bK38b1.2501d034cd216c40fc9daf53cdfdcb1f.0
+Via: SIP/2.0/UDP 172.30.1.10:5060;received=172.30.1.10;rport=5060;branch=z9hG4bKPja81b5db3-ce32-4015-b14b-8d6240110436
+From: "Anonymous" <sip:anonymous@anonymous.invalid>;tag=40f298ab-5c09-4733-b7bc-412814b8cbc4
+To: <sip:badkey@172.30.1.5>;tag=bd1d7729-ed6f-4a00-8dcc-5b1d66980675
+Call-ID: 5a25540e-329e-44ec-8a11-3e942099db4f
+CSeq: 21368 BYE
+Reason: Q.850;cause=0
+Max-Forwards: 69
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:53:54.965] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (559 bytes) to UDP:172.30.1.5:5060 --->
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 172.30.1.5;rport=5060;received=172.30.1.5;branch=z9hG4bK38b1.2501d034cd216c40fc9daf53cdfdcb1f.0
+Via: SIP/2.0/UDP 172.30.1.10:5060;rport=5060;received=172.30.1.10;branch=z9hG4bKPja81b5db3-ce32-4015-b14b-8d6240110436
+Call-ID: 5a25540e-329e-44ec-8a11-3e942099db4f
+From: "Anonymous" <sip:anonymous@anonymous.invalid>;tag=40f298ab-5c09-4733-b7bc-412814b8cbc4
+To: <sip:badkey@172.30.1.5>;tag=bd1d7729-ed6f-4a00-8dcc-5b1d66980675
+CSeq: 21368 BYE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:53:54.965] VERBOSE[1890][C-0000000e] bridge_channel.c: Channel PJSIP/wa-sdes-00000019 left 'simple_bridge' basic-bridge <33eacee1-d662-42c7-9a02-d0ce0a01b49f>
+[2026-12-06 21:53:54.965] VERBOSE[1891][C-0000000e] bridge_channel.c: Channel PJSIP/agent-0000001a left 'simple_bridge' basic-bridge <33eacee1-d662-42c7-9a02-d0ce0a01b49f>
+[2026-12-06 21:53:54.965] VERBOSE[1890][C-0000000e] pbx.c: Spawn extension (from-wa, badkey, 2) exited non-zero on 'PJSIP/wa-sdes-00000019'
+[2026-12-06 21:53:54.966] VERBOSE[989] res_pjsip_logger.c: <--- Transmitting SIP request (477 bytes) to UDP:172.30.2.30:5060 --->
+BYE sip:172.30.2.30:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport;branch=z9hG4bKPja0239b01-4ad5-4def-9671-8a998c37bdc0
+From: "Anonymous" <sip:anonymous@172.30.2.20>;tag=6a17c57e-e7c4-43f0-b7e0-768d6188c334
+To: <sip:agent@172.30.2.30>;tag=39572dfa-bfa0-4218-8eb2-83e2307892e0
+Call-ID: 78c756bf-1d43-4c94-a4f7-ad1613bb4909
+CSeq: 19740 BYE
+Reason: Q.850;cause=16
+Max-Forwards: 70
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:53:54.966] VERBOSE[1890][C-0000000e] pbx.c: Executing [h@from-wa:1] NoOp("PJSIP/wa-sdes-00000019", "NET01 inbound 5a25540e-329e-44ec-8a11-3e942099db4f") in new stack
+[2026-12-06 21:53:54.966] VERBOSE[1890][C-0000000e] pbx.c: Executing [h@from-wa:2] Dial("PJSIP/wa-sdes-00000019", "PJSIP/agent,30,b(sbc-hdr^addhdr^1(5a25540e-329e-44ec-8a11-3e942099db4f))") in new stack
+[2026-12-06 21:53:54.966] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP response (439 bytes) from UDP:172.30.2.30:5060 --->
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport=5060;received=172.30.2.20;branch=z9hG4bKPja0239b01-4ad5-4def-9671-8a998c37bdc0
+Call-ID: 78c756bf-1d43-4c94-a4f7-ad1613bb4909
+From: "Anonymous" <sip:anonymous@172.30.2.20>;tag=6a17c57e-e7c4-43f0-b7e0-768d6188c334
+To: <sip:agent@172.30.2.30>;tag=39572dfa-bfa0-4218-8eb2-83e2307892e0
+CSeq: 19740 BYE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:53:54.966] VERBOSE[1890][C-0000000e] app_dial.c: Caller hung up before dial.
+[2026-12-06 21:53:54.966] VERBOSE[1890][C-0000000e] pbx.c: Spawn extension (from-wa, h, 2) exited non-zero on 'PJSIP/wa-sdes-00000019'

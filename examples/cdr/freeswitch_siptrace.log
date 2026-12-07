@@ -1,0 +1,31 @@
+2025-10-14 17:00:29.954321 [NOTICE] switch_channel.c:1142 New Channel sofia/external/wa@203.0.113.5 [a1111111]
+recv 412 bytes from tls/[203.0.113.5]:5061 at 17:00:29.954000:
+   ------------------------------------------------------------------------
+   INVITE sip:9002@198.51.100.20:5061;transport=tls SIP/2.0
+   Via: SIP/2.0/TLS 203.0.113.5:5061;branch=z9hG4bKfs1
+   From: <sip:wa@203.0.113.5>;tag=f1
+   To: <sip:9002@198.51.100.20>
+   Call-ID: fs-tls-0002@203.0.113.5
+   CSeq: 1 INVITE
+   Content-Type: application/sdp
+   
+   v=0
+   o=- 1 1 IN IP4 203.0.113.5
+   s=-
+   c=IN IP4 203.0.113.5
+   t=0 0
+   m=audio 4000 RTP/SAVP 111
+   a=rtpmap:111 opus/48000/2
+   a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:WnQ0dFhKcGhIcXhGNUt3ZXJ3NlVvc2hxbm1QTXJ6
+   ------------------------------------------------------------------------
+send 320 bytes to tls/[203.0.113.5]:5061 at 17:00:29.990000:
+   ------------------------------------------------------------------------
+   SIP/2.0 488 Not Acceptable Here
+   Via: SIP/2.0/TLS 203.0.113.5:5061;branch=z9hG4bKfs1
+   From: <sip:wa@203.0.113.5>;tag=f1
+   To: <sip:9002@198.51.100.20>;tag=t1
+   Call-ID: fs-tls-0002@203.0.113.5
+   CSeq: 1 INVITE
+   Warning: 305 freeswitch "Incompatible media format"
+   Content-Length: 0
+   ------------------------------------------------------------------------

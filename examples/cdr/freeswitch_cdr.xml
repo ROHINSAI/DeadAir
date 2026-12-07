@@ -1,0 +1,34 @@
+<!-- Two FreeSWITCH XML CDRs (mod_xml_cdr) for one bridged call: the inbound A-leg from the carrier,
+     and the B-leg to the agent. Values are made up for the example; the variable names are FreeSWITCH's.
+     The carrier leg received no RTP while the SBC sent 2950 packets: a firewall-style fault. -->
+<cdr core-uuid="x">
+  <variables>
+    <uuid>a1111111-0000-0000-0000-000000000001</uuid>
+    <direction>inbound</direction>
+    <sip_call_id>fs-ext-0001%40203.0.113.5</sip_call_id>
+    <bridge_uuid>b2222222-0000-0000-0000-000000000002</bridge_uuid>
+    <sip_term_status>200</sip_term_status>
+    <billsec>59</billsec>
+    <answer_epoch>1765000000</answer_epoch>
+    <switch_r_sdp>v=0%0Ao=- 1 1 IN IP4 203.0.113.5%0As=-%0Ac=IN IP4 203.0.113.5%0At=0 0%0Am=audio 4000 RTP/AVP 0 101%0Aa=rtpmap:0 PCMU/8000%0Aa=rtpmap:101 telephone-event/8000%0A</switch_r_sdp>
+    <rtp_local_sdp_str>v=0%0Ao=- 2 2 IN IP4 198.51.100.20%0As=-%0Ac=IN IP4 198.51.100.20%0At=0 0%0Am=audio 20000 RTP/AVP 0 101%0Aa=rtpmap:0 PCMU/8000%0Aa=rtpmap:101 telephone-event/8000%0A</rtp_local_sdp_str>
+    <rtp_audio_in_packet_count>0</rtp_audio_in_packet_count>
+    <rtp_audio_out_packet_count>2950</rtp_audio_out_packet_count>
+    <sip_profile_name>external</sip_profile_name>
+  </variables>
+</cdr>
+<cdr core-uuid="x">
+  <variables>
+    <uuid>b2222222-0000-0000-0000-000000000002</uuid>
+    <direction>outbound</direction>
+    <sip_call_id>fs-int-0001%4010.0.0.5</sip_call_id>
+    <originator>a1111111-0000-0000-0000-000000000001</originator>
+    <sip_term_status>200</sip_term_status>
+    <billsec>59</billsec>
+    <answer_epoch>1765000000</answer_epoch>
+    <rtp_local_sdp_str>v=0%0Ao=- 3 3 IN IP4 10.0.0.20%0As=-%0Ac=IN IP4 10.0.0.20%0At=0 0%0Am=audio 20002 RTP/AVP 0 101%0Aa=rtpmap:0 PCMU/8000%0Aa=rtpmap:101 telephone-event/8000%0A</rtp_local_sdp_str>
+    <switch_r_sdp>v=0%0Ao=- 4 4 IN IP4 10.0.0.31%0As=-%0Ac=IN IP4 10.0.0.31%0At=0 0%0Am=audio 30000 RTP/AVP 0 101%0Aa=rtpmap:0 PCMU/8000%0Aa=rtpmap:101 telephone-event/8000%0A</switch_r_sdp>
+    <rtp_audio_in_packet_count>2948</rtp_audio_in_packet_count>
+    <rtp_audio_out_packet_count>0</rtp_audio_out_packet_count>
+  </variables>
+</cdr>

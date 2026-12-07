@@ -1,0 +1,32 @@
+{
+  "_comment": "Thresholds used by the rules. Copy this file, change values, pass it with --config.",
+  "loss_pct_threshold": 2.0,
+  "_loss_note": "Set to what the platform's own healthy calls show (e.g. their 95th percentile loss). 2 % is only a starting point.",
+  "jitter_ms_threshold": 30.0,
+  "_jitter_note": "RFC 3550 interarrival jitter at the receiver. Packets later than the jitter buffer are discarded, which sounds like loss.",
+  "late_start_s": 2.0,
+  "_late_start_note": "A stream whose first packet arrives this long after answer, while the other direction started on time, is one-way audio at the start.",
+  "srtp_fail_ratio": 0.5,
+  "payload_mismatch_ratio": 0.5,
+  "media_stop_gap_s": 5.0,
+  "reinvite_match_window_s": 2.0,
+  "reachable_networks": {
+    "external": [
+      "public"
+    ],
+    "internal": [
+      "public",
+      "private"
+    ]
+  },
+  "_reachable_note": "Where a leg's SDP c= address may point. 'public' and 'private' are keywords; CIDRs are allowed too.",
+  "whatsapp": {
+    "no_media_hangup_s": 20,
+    "media_stop_hangup_s": 30
+  },
+  "lost_ack_s": 32,
+  "duration_spike_tolerance_s": 1.5,
+  "group_min_calls": 20,
+  "group_rate_factor": 2.0,
+  "srtp_min_failures_midcall": 25
+}

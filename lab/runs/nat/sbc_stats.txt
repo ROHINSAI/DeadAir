@@ -1,0 +1,10 @@
+
+                                             ...........Receive......... .........Transmit..........
+ BridgeId ChannelId ........ UpTime.. Codec.   Count    Lost Pct  Jitter   Count    Lost Pct  Jitter RTT....
+ ===========================================================================================================
+
+ 4d116a0c agent-00000017     00:00:10 ulaw      542       0    0   0.000    543       0    0   0.000   0.001
+ 4d116a0c wa-nolatch-0000001 00:00:10 opus      543       0    0   0.000    542       0    0   0.000   0.000
+
+Objects found: 2
+

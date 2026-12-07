@@ -1,0 +1,33 @@
+{
+  "scenario": "tls_codec",
+  "description": "G.722-only offer over TLS; the SBC answers 488",
+  "expected": {
+    "cause": "unsupported_codec",
+    "sub_reason": null,
+    "also": []
+  },
+  "channel": "whatsapp",
+  "sbc": {
+    "external_ip": "172.30.1.20",
+    "internal_ip": "172.30.2.20",
+    "product": "asterisk"
+  },
+  "sip_source": "sbc_log",
+  "sbc_profile": "sdes",
+  "far_end_ip": "172.30.1.10",
+  "reachable_networks": {
+    "external": [
+      "172.30.1.0/24"
+    ],
+    "internal": [
+      "172.30.2.0/24"
+    ]
+  },
+  "tags": {
+    "sbc": "lab-asterisk-20",
+    "site": "lab",
+    "endpoint": "asterisk-agent",
+    "key_exchange": "none",
+    "sip_transport": "tls"
+  }
+}

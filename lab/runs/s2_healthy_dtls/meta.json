@@ -1,0 +1,33 @@
+{
+  "scenario": "s2_healthy_dtls",
+  "description": "DTLS-SRTP + ICE through Kamailio + rtpengine, plain RTP to the agent",
+  "expected": {
+    "cause": "healthy",
+    "sub_reason": null,
+    "also": []
+  },
+  "channel": "whatsapp",
+  "sbc": {
+    "external_ip": "172.30.1.21",
+    "internal_ip": "172.30.2.21",
+    "product": "kamailio+rtpengine"
+  },
+  "sip_source": "capture",
+  "sbc_profile": null,
+  "far_end_ip": "172.30.1.10",
+  "reachable_networks": {
+    "external": [
+      "172.30.1.0/24"
+    ],
+    "internal": [
+      "172.30.2.0/24"
+    ]
+  },
+  "tags": {
+    "sbc": "lab-kamailio-rtpengine",
+    "site": "lab",
+    "endpoint": "asterisk-agent",
+    "key_exchange": "dtls",
+    "sip_transport": "udp"
+  }
+}

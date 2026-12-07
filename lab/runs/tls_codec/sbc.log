@@ -1,0 +1,67 @@
+[2026-12-06 22:00:18.275] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (1075 bytes) from TLS:172.30.1.10:48879 --->
+INVITE sip:tls_codec@172.30.1.20:5061;transport=tls SIP/2.0
+Via: SIP/2.0/TLS 172.30.1.10:5061;rport;branch=z9hG4bKPj11ceef83-af2c-4169-8c39-1b59e01fc00b;alias
+From: "Anonymous" <sip:anonymous@anonymous.invalid>;tag=30ef8a94-1b34-43c7-8bcb-8534716373cd
+To: <sip:tls_codec@172.30.1.20>
+Contact: <sip:asterisk@172.30.1.10:5061;transport=TLS>
+Call-ID: 18e2f611-ac84-48e4-a28f-16b0f9ad2a91
+CSeq: 4766 INVITE
+Allow: OPTIONS, REGISTER, SUBSCRIBE, NOTIFY, PUBLISH, INVITE, ACK, BYE, CANCEL, UPDATE, PRACK, MESSAGE, INFO, REFER
+Supported: 100rel, timer, replaces, norefersub, histinfo
+Session-Expires: 1800
+Min-SE: 90
+Max-Forwards: 70
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Type: application/sdp
+Content-Length:   318
+
+v=0
+o=- 114582051 114582051 IN IP4 172.30.1.10
+s=Asterisk
+c=IN IP4 172.30.1.10
+t=0 0
+m=audio 10470 RTP/SAVP 9 101
+a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:0G7AoY/RZNPN7VoDUx+Z8xJ2edSd4YNqPWsUGSkB
+a=rtpmap:9 G722/8000
+a=rtpmap:101 telephone-event/8000
+a=fmtp:101 0-16
+a=ptime:20
+a=maxptime:140
+a=sendrecv
+
+[2026-12-06 22:00:18.276] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (421 bytes) to TLS:172.30.1.10:48879 --->
+SIP/2.0 100 Trying
+Via: SIP/2.0/TLS 172.30.1.10:5061;rport=48879;received=172.30.1.10;branch=z9hG4bKPj11ceef83-af2c-4169-8c39-1b59e01fc00b;alias
+Call-ID: 18e2f611-ac84-48e4-a28f-16b0f9ad2a91
+From: "Anonymous" <sip:anonymous@anonymous.invalid>;tag=30ef8a94-1b34-43c7-8bcb-8534716373cd
+To: <sip:tls_codec@172.30.1.20>
+CSeq: 4766 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 22:00:18.278] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (475 bytes) to TLS:172.30.1.10:48879 --->
+SIP/2.0 488 Not Acceptable Here
+Via: SIP/2.0/TLS 172.30.1.10:5061;rport=48879;received=172.30.1.10;branch=z9hG4bKPj11ceef83-af2c-4169-8c39-1b59e01fc00b;alias
+Call-ID: 18e2f611-ac84-48e4-a28f-16b0f9ad2a91
+From: "Anonymous" <sip:anonymous@anonymous.invalid>;tag=30ef8a94-1b34-43c7-8bcb-8534716373cd
+To: <sip:tls_codec@172.30.1.20>;tag=54b1e97d-931a-4068-b994-7d2813e2a22f
+CSeq: 4766 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 22:00:18.278] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (492 bytes) from TLS:172.30.1.10:48879 --->
+ACK sip:tls_codec@172.30.1.20:5061;transport=tls SIP/2.0
+Via: SIP/2.0/TLS 172.30.1.10:5061;rport;branch=z9hG4bKPj11ceef83-af2c-4169-8c39-1b59e01fc00b;alias
+From: "Anonymous" <sip:anonymous@anonymous.invalid>;tag=30ef8a94-1b34-43c7-8bcb-8534716373cd
+To: <sip:tls_codec@172.30.1.20>;tag=54b1e97d-931a-4068-b994-7d2813e2a22f
+Call-ID: 18e2f611-ac84-48e4-a28f-16b0f9ad2a91
+CSeq: 4766 ACK
+Max-Forwards: 70
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 22:00:29.019] VERBOSE[20] asterisk.c: Remote UNIX connection
+[2026-12-06 22:00:29.019] VERBOSE[3980] asterisk.c: Remote UNIX connection disconnected

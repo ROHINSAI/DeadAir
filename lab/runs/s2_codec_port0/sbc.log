@@ -1,0 +1,23 @@
+[1796594539.611244] INFO: [1-1664@172.30.1.11]: [control] Received command 'offer' from 127.0.0.1:37852
+[1796594539.611319] NOTICE: [1-1664@172.30.1.11]: [core] Creating new call
+[1796594539.611527] INFO: [1-1664@172.30.1.11]: [control] Replying to 'offer' from 127.0.0.1:37852 (elapsed time 0.000254 sec)
+[1796594539.613520] INFO: [1-1664@172.30.1.11]: [control] Received command 'answer' from 127.0.0.1:44249
+[1796594539.896241] INFO: [1-1664@172.30.1.11]: [control] Replying to 'answer' from 127.0.0.1:44249 (elapsed time 0.282708 sec)
+[1796594541.356993] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] Final packet stats:
+[1796594541.357030] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] --- Tag '6b50dd39-a9da-440a-84b9-ffd69f83b007', created 0:42 ago for branch ''
+[1796594541.357033] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] ---     subscribed to '7f2606e3-a92e-462c-9679-1687eb62bb53'
+[1796594541.357035] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] ---     subscription for '7f2606e3-a92e-462c-9679-1687eb62bb53'
+[1796594541.357042] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] ------ Media #1 (audio over UDP/TLS/RTP/SAVPF) using PCMU/8000
+[1796594541.357049] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] --------- Port     172.30.1.21:30252 <>     172.30.1.10:10820, SSRC 67b876ce, in 593 p, 101996 b, 0 e, 30 ts, out 594 p, 108596 b, 0 e
+[1796594541.357052] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] --------- Port     172.30.1.21:30253 <>     172.30.1.10:10821 (RTCP), SSRC 67b876ce, in 2 p, 200 b, 0 e, 32 ts, out 5 p, 1267 b, 0 e
+[1796594541.357056] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] --- Tag '7f2606e3-a92e-462c-9679-1687eb62bb53', created 0:42 ago for branch ''
+[1796594541.357058] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] ---     subscribed to '6b50dd39-a9da-440a-84b9-ffd69f83b007'
+[1796594541.357060] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] ---     subscription for '6b50dd39-a9da-440a-84b9-ffd69f83b007'
+[1796594541.357064] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] ------ Media #1 (audio over RTP/AVP) using PCMU/8000
+[1796594541.357067] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] --------- Port     172.30.2.21:30026 <>     172.30.2.30:10792, SSRC 2250c6bd, in 592 p, 101824 b, 0 e, 30 ts, out 593 p, 101996 b, 0 e
+[1796594541.357070] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] --------- Port     172.30.2.21:30027 <>     172.30.2.30:10793 (RTCP), SSRC 2250c6bd, in 2 p, 200 b, 0 e, 32 ts, out 2 p, 200 b, 0 e
+[1796594541.902881] INFO: [1-1664@172.30.1.11]: [control] Received command 'delete' from 127.0.0.1:37852
+[1796594541.902993] INFO: [1-1664@172.30.1.11]: [core] Scheduling deletion of call branch '1664SIPpTag001' (via-branch '') in 30 seconds
+[1796594541.903000] INFO: [1-1664@172.30.1.11]: [core] Scheduling deletion of call branch '8SIPpTag011' (via-branch '') in 30 seconds
+[1796594541.903003] INFO: [1-1664@172.30.1.11]: [core] Scheduling deletion of entire call in 30 seconds
+[1796594541.903014] INFO: [1-1664@172.30.1.11]: [control] Replying to 'delete' from 127.0.0.1:37852 (elapsed time 0.000107 sec)

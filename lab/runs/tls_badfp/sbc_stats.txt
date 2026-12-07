@@ -1,0 +1,10 @@
+
+                                             ...........Receive......... .........Transmit..........
+ BridgeId ChannelId ........ UpTime.. Codec.   Count    Lost Pct  Jitter   Count    Lost Pct  Jitter RTT....
+ ===========================================================================================================
+
+ cebdbd39 agent-00000042     00:00:10 ulaw      540       0    0   0.000    541       0    0   0.000   0.000
+ cebdbd39 wa-dtls-00000041   00:00:10 opus      541       0    0   0.000    540       0    0   0.000   0.001
+
+Objects found: 2
+

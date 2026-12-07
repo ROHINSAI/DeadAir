@@ -1,0 +1,33 @@
+{
+  "scenario": "tls_badfp",
+  "description": "badfp: the proxy changes the a=fingerprint, then SIP goes over TLS to the SBC",
+  "expected": {
+    "cause": "srtp_key_mismatch",
+    "sub_reason": "dtls_fingerprint",
+    "also": []
+  },
+  "channel": "whatsapp",
+  "sbc": {
+    "external_ip": "172.30.1.20",
+    "internal_ip": "172.30.2.20",
+    "product": "asterisk"
+  },
+  "sip_source": "sbc_log",
+  "sbc_profile": "sdes",
+  "far_end_ip": "172.30.1.10",
+  "reachable_networks": {
+    "external": [
+      "172.30.1.0/24"
+    ],
+    "internal": [
+      "172.30.2.0/24"
+    ]
+  },
+  "tags": {
+    "sbc": "lab-asterisk-20",
+    "site": "lab",
+    "endpoint": "asterisk-agent",
+    "key_exchange": "dtls",
+    "sip_transport": "tls"
+  }
+}

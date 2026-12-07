@@ -1,0 +1,10 @@
+
+                                             ...........Receive......... .........Transmit..........
+ BridgeId ChannelId ........ UpTime.. Codec.   Count    Lost Pct  Jitter   Count    Lost Pct  Jitter RTT....
+ ===========================================================================================================
+
+ de135e6a agent-00000036     00:00:07 ulaw      340       0    0   0.000    341       0    0   0.000   0.000
+ de135e6a wa-early-00000035  00:00:11 opus      341       0    0   0.001    540       0    0   0.000   0.001
+
+Objects found: 2
+

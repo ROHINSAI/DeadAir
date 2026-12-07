@@ -1,0 +1,26 @@
+[1796594499.327620] INFO: [control] Received command 'ping' from 127.0.0.1:37852
+[1796594499.327699] INFO: [control] Replying to 'ping' from 127.0.0.1:37852 (elapsed time 0.000001 sec)
+[1796594499.327995] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [control] Received command 'offer' from 127.0.0.1:37852
+[1796594499.328584] NOTICE: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] Creating new call
+[1796594499.329856] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [control] Replying to 'offer' from 127.0.0.1:37852 (elapsed time 0.001853 sec)
+[1796594499.331871] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [control] Received command 'answer' from 127.0.0.1:44249
+[1796594499.332614] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [control] Replying to 'answer' from 127.0.0.1:44249 (elapsed time 0.000729 sec)
+[1796594499.333630] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30252]: [ice] ICE negotiated: peer for component 1 is 172.30.1.10:10820
+[1796594499.333639] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30252]: [ice] ICE negotiated: local interface 172.30.1.21
+[1796594499.335142] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30252]: [crypto] DTLS: Peer certificate accepted
+[1796594499.336800] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30252]: [crypto] DTLS-SRTP successfully negotiated using AES_CM_128_HMAC_SHA1_80
+[1796594499.355274] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30253]: [ice] ICE negotiated: peer for component 1 is 172.30.1.10:10820
+[1796594499.355285] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30253]: [ice] ICE negotiated: local interface 172.30.1.21
+[1796594499.368120] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30253]: [ice] ICE negotiated: peer for component 1 is 172.30.1.10:10820
+[1796594499.368129] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30253]: [ice] ICE negotiated: local interface 172.30.1.21
+[1796594500.334067] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30253]: [crypto] DTLS: Peer certificate accepted
+[1796594500.335549] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30253]: [crypto] DTLS-SRTP successfully negotiated using AES_CM_128_HMAC_SHA1_80
+[1796594503.014226] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30252]: [core] Confirmed peer address as 172.30.1.10:10820
+[1796594503.014626] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/7f2606e3-a92e-462c-9679-1687eb62bb53/1 port 30026]: [core] Confirmed peer address as 172.30.2.30:10792
+[1796594504.353514] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/7f2606e3-a92e-462c-9679-1687eb62bb53/1 port 30027]: [core] Confirmed peer address as 172.30.2.30:10793
+[1796594504.353981] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1/6b50dd39-a9da-440a-84b9-ffd69f83b007/1 port 30253]: [core] Confirmed peer address as 172.30.1.10:10821
+[1796594511.199517] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [control] Received command 'delete' from 127.0.0.1:37852
+[1796594511.199630] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] Scheduling deletion of call branch '6b50dd39-a9da-440a-84b9-ffd69f83b007' (via-branch '') in 30 seconds
+[1796594511.199637] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] Scheduling deletion of call branch '7f2606e3-a92e-462c-9679-1687eb62bb53' (via-branch '') in 30 seconds
+[1796594511.199639] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [core] Scheduling deletion of entire call in 30 seconds
+[1796594511.199666] INFO: [7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1]: [control] Replying to 'delete' from 127.0.0.1:37852 (elapsed time 0.000115 sec)

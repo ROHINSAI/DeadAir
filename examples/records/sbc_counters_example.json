@@ -1,0 +1,63 @@
+{
+ "call_id": "7f3a-wa-0001",
+ "channel": "whatsapp",
+ "duration_s": 20.4,
+ "ended_by": "far",
+ "tags": {
+  "sbc": "sbc-edge-1",
+  "site": "mumbai",
+  "endpoint": "softphone",
+  "version": "4.2.1",
+  "key_exchange": "dtls"
+ },
+ "legs": [
+  {
+   "role": "external",
+   "call_id": "7f3a-wa-0001",
+   "link_id": "b2b-99",
+   "offerer": "far",
+   "final_status": 200,
+   "final_reason": "OK",
+   "challenged": true,
+   "offer_sdp": "v=0\r\no=- 1 1 IN IP4 57.144.135.35\r\ns=-\r\nc=IN IP4 57.144.135.35\r\nt=0 0\r\nm=audio 3480 UDP/TLS/RTP/SAVPF 111 126\r\na=ice-lite\r\na=ice-ufrag:abcd\r\na=fingerprint:sha-256 AA:BB\r\na=setup:actpass\r\na=rtpmap:111 opus/48000/2\r\na=rtpmap:126 telephone-event/8000\r\n",
+   "answer_sdp": "v=0\r\no=- 1 1 IN IP4 203.0.113.20\r\ns=-\r\nc=IN IP4 203.0.113.20\r\nt=0 0\r\nm=audio 40000 UDP/TLS/RTP/SAVPF 111 126\r\na=ice-ufrag:efgh\r\na=fingerprint:sha-256 CC:DD\r\na=setup:active\r\na=rtpmap:111 opus/48000/2\r\na=rtpmap:126 telephone-event/8000\r\n",
+   "ack_received": true,
+   "ice": {
+    "used": true,
+    "checks_sent": 42,
+    "checks_answered": 0
+   },
+   "dtls": {
+    "used": true,
+    "handshake": "not_started"
+   },
+   "streams": {
+    "in": {
+     "sent": null,
+     "received": 0
+    },
+    "out": {
+     "sent": 0,
+     "received": null
+    }
+   }
+  },
+  {
+   "role": "internal",
+   "call_id": "b2b-99",
+   "link_id": "7f3a-wa-0001",
+   "offerer": "sbc",
+   "final_status": 200,
+   "ack_received": true,
+   "streams": {
+    "in": {
+     "received": 1010,
+     "loss_pct": 0.1
+    },
+    "out": {
+     "sent": 0
+    }
+   }
+  }
+ ]
+}

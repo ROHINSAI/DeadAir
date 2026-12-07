@@ -1,0 +1,72 @@
+# NET-01 lab: a small copy of the WhatsApp -> SBC -> agent call path.
+#
+#   wan 172.30.1.0/24  ("internet" side)                     lan 172.30.2.0/24 (agent side)
+#   caller (Asterisk, WhatsApp stand-in) .10 ──┐
+#   sipp   (scripted offers / re-INVITEs) .11 ──┼── sbc .20 (Asterisk B2BUA) .20 ── agent .30
+#   kamailio (SIP proxy, SDP faults)       .5 ──┤     SIP goes caller -> kamailio -> sbc; media goes caller <-> sbc
+#                                               └── sbc2 .21 (Kamailio + rtpengine) .21 ── agent .30 / agent2 .31 (SIPp)
+#
+# Two SBC products, so the rules don't lean on one product's habits:
+#   sbc  = Asterisk B2BUA (new Call-ID per leg, 488 on a bad offer, lenient DTLS)
+#   sbc2 = Kamailio proxy + rtpengine (same Call-ID on both legs, strict DTLS fingerprint check)
+#   agent2 answers a codec it cannot do with 200 OK and m=audio 0, instead of 488.
+# Kamailio -> sbc also runs over TLS for the tls_* scenarios, as WhatsApp's SIP does; SIP then comes from the SBC log.
+#
+# Firewall and loss faults are iptables rules in the *receiving* host's INPUT chain, which
+# behaves like a drop on the network path. Captures use NFLOG at the end of INPUT/OUTPUT,
+# so each capture shows what that host really sent and received past the firewall, the same
+# view a capture behind a separate edge firewall would give.
+name: net01lab
+
+x-node: &node
+  image: net01-lab
+  build: ./docker
+  cap_add: [NET_ADMIN, NET_RAW]
+  init: true
+  volumes:
+    - ./conf:/conf:ro
+    - ./runs:/runs
+
+services:
+  kamailio:
+    <<: *node
+    command: ["bash", "/conf/kamailio/start.sh"]
+    networks: { wan: { ipv4_address: 172.30.1.5 } }
+
+  caller:
+    <<: *node
+    command: ["bash", "/conf/asterisk-start.sh", "caller"]
+    networks: { wan: { ipv4_address: 172.30.1.10 } }
+
+  sipp:
+    <<: *node
+    command: ["sleep", "infinity"]
+    networks: { wan: { ipv4_address: 172.30.1.11 } }
+
+  sbc:
+    <<: *node
+    command: ["bash", "/conf/asterisk-start.sh", "sbc"]
+    networks:
+      wan: { ipv4_address: 172.30.1.20 }
+      lan: { ipv4_address: 172.30.2.20 }
+
+  agent:
+    <<: *node
+    command: ["bash", "/conf/asterisk-start.sh", "agent"]
+    networks: { lan: { ipv4_address: 172.30.2.30 } }
+
+  sbc2:
+    <<: *node
+    command: ["bash", "/conf/sbc2/start.sh"]
+    networks:
+      wan: { ipv4_address: 172.30.1.21 }
+      lan: { ipv4_address: 172.30.2.21 }
+
+  agent2:
+    <<: *node
+    command: ["bash", "-c", "cd /tmp && exec sipp -sf /conf/sipp/uas-port0.xml -i 172.30.2.31 -p 5060 -nostdin -trace_err"]
+    networks: { lan: { ipv4_address: 172.30.2.31 } }
+
+networks:
+  wan: { ipam: { config: [{ subnet: 172.30.1.0/24 }] } }
+  lan: { ipam: { config: [{ subnet: 172.30.2.0/24 }] } }

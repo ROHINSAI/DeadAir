@@ -1,0 +1,10 @@
+
+                                             ...........Receive......... .........Transmit..........
+ BridgeId ChannelId ........ UpTime.. Codec.   Count    Lost Pct  Jitter   Count    Lost Pct  Jitter RTT....
+ ===========================================================================================================
+
+ 46eae129 agent-0000002e     00:00:11 ulaw      512       0    0   0.000      0       0    0   0.000   0.000
+ 46eae129 wa-sipp-0000002d   00:00:11 ulaw      532       0    0   0.000    512       0    0   0.002   0.000
+
+Objects found: 2
+

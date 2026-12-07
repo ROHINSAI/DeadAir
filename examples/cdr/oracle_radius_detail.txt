@@ -1,0 +1,28 @@
+Tue Oct 14 17:01:30 2025
+	Acct-Status-Type = Stop
+	Acct-Session-Id = "oracle-0001"
+	Acct-Session-Time = 60
+	Acme-Session-Ingress-CallId = "or-ext-1@203.0.113.5"
+	Acme-Session-Egress-CallId = "or-int-1@10.0.0.20"
+	Acme-Session-Ingress-Realm = "whatsapp"
+	Acme-Session-Egress-Realm = "agents"
+	Acme-Session-Disposition = 3
+	Acme-Disconnect-Cause = 16
+	Acme-Calling-Packets_FS1 = 3000
+	Acme-Called-Packets_FS1 = 2990
+	Acme-Calling-RTP-Packets-Lost_FS1 = 420
+	Acme-Called-RTP-Packets-Lost_FS1 = 1
+	Acme-Calling-RTCP-Packets-Lost_FS1 = 3
+	Acme-Calling-RTP-Avg-Jitter_FS1 = 12
+	Acme-Called-RTP-Avg-Jitter_FS1 = 2
+
+Tue Oct 14 17:05:30 2025
+	Acct-Status-Type = Stop
+	Acct-Session-Id = "oracle-0002"
+	Acct-Session-Time = 0
+	Acme-Session-Ingress-CallId = "or-ext-2@203.0.113.5"
+	Acme-Session-Egress-CallId = "or-int-2@10.0.0.20"
+	Acme-Session-Ingress-Realm = "whatsapp"
+	Acme-Session-Egress-Realm = "agents"
+	Acme-Session-Disposition = 1
+	Acme-Disconnect-Cause = 88

@@ -1,0 +1,10 @@
+
+                                             ...........Receive......... .........Transmit..........
+ BridgeId ChannelId ........ UpTime.. Codec.   Count    Lost Pct  Jitter   Count    Lost Pct  Jitter RTT....
+ ===========================================================================================================
+
+ 61ccf911 agent-0000003c     00:00:11 ulaw      540       0    0   0.000    541       0    0   0.000   0.000
+ 61ccf911 wa-sdes-0000003b   00:00:11 opus      541       0    0   0.000    540       0    0   0.000   0.001
+
+Objects found: 2
+

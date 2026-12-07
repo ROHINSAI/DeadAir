@@ -1,0 +1,5 @@
+========================= RTP Streams ========================
+   Start time      End time     Src IP addr  Port    Dest IP addr  Port       SSRC          Payload  Pkts         Lost   Min Delta(ms)  Mean Delta(ms)   Max Delta(ms)  Min Jitter(ms) Mean Jitter(ms)  Max Jitter(ms) Problems?
+     0.528366     11.827928     172.30.1.20 10956     172.30.1.10 10560 0x62806AE5             opus   566     0 (0.0%)          16.774          19.999          21.869           0.012           0.091           0.532 
+     0.527807     11.827626     172.30.2.30 10832     172.30.2.20 10368 0x34DD1872            g711U   566     0 (0.0%)          16.432          20.000          22.193           0.007           0.048           0.465 
+==============================================================

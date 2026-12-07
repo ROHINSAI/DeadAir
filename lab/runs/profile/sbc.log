@@ -1,0 +1,64 @@
+[2026-12-06 21:52:05.231] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (773 bytes) from UDP:172.30.1.5:5060 --->
+INVITE sip:profile@172.30.1.5:5060 SIP/2.0
+Record-Route: <sip:172.30.1.5;lr=on;ftag=532SIPpTag001>
+Via: SIP/2.0/UDP 172.30.1.5;branch=z9hG4bKe089.06ae3b15bb90f9c5279531d8f8dd8715.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-532-1-0
+From: "WhatsApp" <sip:caller@172.30.1.11:5060>;tag=532SIPpTag001
+To: <sip:profile@172.30.1.5:5060>
+Call-ID: 1-532@172.30.1.11
+CSeq: 1 INVITE
+Contact: <sip:caller@172.30.1.11:5060>
+Max-Forwards: 69
+Content-Type: application/sdp
+Content-Length:   250
+X-Lab-Profile: plain
+
+v=0
+o=- 1 1 IN IP4 172.30.1.11
+s=-
+c=IN IP4 172.30.1.11
+t=0 0
+m=audio 20000 RTP/SAVP 0 101
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:WVNfX19zZW1jdGwgKCkgewkyMjA7fQp9CnVubGVz
+a=sendrecv
+
+[2026-12-06 21:52:05.232] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (467 bytes) to UDP:172.30.1.5:5060 --->
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 172.30.1.5;rport=5060;received=172.30.1.5;branch=z9hG4bKe089.06ae3b15bb90f9c5279531d8f8dd8715.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-532-1-0
+Record-Route: <sip:172.30.1.5:5060;lr;ftag=532SIPpTag001>
+Call-ID: 1-532@172.30.1.11
+From: "WhatsApp" <sip:caller@172.30.1.11>;tag=532SIPpTag001
+To: <sip:profile@172.30.1.5>
+CSeq: 1 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:52:05.232] ERROR[988] res_pjsip_session.c:  wa-plain: Couldn't negotiate stream 0:audio-0:audio:sendrecv (nothing)
+[2026-12-06 21:52:05.232] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (521 bytes) to UDP:172.30.1.5:5060 --->
+SIP/2.0 488 Not Acceptable Here
+Via: SIP/2.0/UDP 172.30.1.5;rport=5060;received=172.30.1.5;branch=z9hG4bKe089.06ae3b15bb90f9c5279531d8f8dd8715.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-532-1-0
+Record-Route: <sip:172.30.1.5:5060;lr;ftag=532SIPpTag001>
+Call-ID: 1-532@172.30.1.11
+From: "WhatsApp" <sip:caller@172.30.1.11>;tag=532SIPpTag001
+To: <sip:profile@172.30.1.5>;tag=884d86b4-50dc-4862-baa9-f28890d0db82
+CSeq: 1 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:52:05.232] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (341 bytes) from UDP:172.30.1.5:5060 --->
+ACK sip:profile@172.30.1.5:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.1.5;branch=z9hG4bKe089.06ae3b15bb90f9c5279531d8f8dd8715.0
+From: "WhatsApp" <sip:caller@172.30.1.11:5060>;tag=532SIPpTag001
+To: <sip:profile@172.30.1.5>;tag=884d86b4-50dc-4862-baa9-f28890d0db82
+Call-ID: 1-532@172.30.1.11
+CSeq: 1 ACK
+Max-Forwards: 69
+Content-Length: 0
+
+

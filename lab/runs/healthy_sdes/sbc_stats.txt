@@ -1,0 +1,10 @@
+
+                                             ...........Receive......... .........Transmit..........
+ BridgeId ChannelId ........ UpTime.. Codec.   Count    Lost Pct  Jitter   Count    Lost Pct  Jitter RTT....
+ ===========================================================================================================
+
+ f4d32baa agent-0000000f     00:00:11 ulaw      538       0    0   0.000    539       0    0   0.000   0.000
+ f4d32baa wa-sdes-0000000e   00:00:11 opus      539       0    0   0.000    538       0    0   0.000   0.002
+
+Objects found: 2
+

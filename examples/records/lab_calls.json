@@ -1,0 +1,6536 @@
+[
+ {
+  "call_id": "lab:badfp",
+  "channel": "whatsapp",
+  "duration_s": 11.867650985717773,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "dtls",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "73011c4a-24a9-427d-a145-97fb57df6d12",
+    "link_id": "767aedb3-3a36-4eb5-ba66-0d663ff38635",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1853578588 1853578588 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10196 UDP/TLS/RTP/SAVPF 107 0 101\na=connection:new\na=setup:actpass\na=fingerprint:SHA-256 00:47:A8:FA:D9:2A:28:03:EF:9C:00:F4:53:4A:1F:1A:F3:A4:3D:C6:CE:2B:05:99:8A:E2:4B:88:20:B7:F6:49\na=ice-ufrag:35ca4cc9561fd7f4012f55570aa40df3\na=ice-pwd:5c47a3dd5dcb1d21042e64061d42f531\na=candidate:Hac1e010a 1 UDP 2130706431 172.30.1.10 10196 typ host\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\na=rtcp-mux\n",
+    "answer_sdp": "v=0\no=- 1853578588 1853578590 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10774 UDP/TLS/RTP/SAVPF 107 0 101\na=connection:new\na=setup:active\na=fingerprint:SHA-256 85:42:53:85:CC:43:9D:BF:3B:C5:55:AD:77:A6:41:14:C1:9F:D0:8D:25:DD:0D:75:83:E1:58:29:BC:04:5E:F1\na=ice-ufrag:13c5254d5f04c5dd7a1a60c4389044f6\na=ice-pwd:5537cc3b1f51574f089a5a644a4dbc90\na=candidate:Hac1e0114 1 UDP 2130706431 172.30.1.20 10774 typ host\na=candidate:Hac1e0214 1 UDP 2130706431 172.30.2.20 10774 typ host\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\na=rtcp-mux\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "dtls"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {
+     "used": true,
+     "checks_sent": 2,
+     "checks_answered": 2,
+     "checks_received": 2,
+     "answers_sent": 2
+    },
+    "dtls": {
+     "used": true,
+     "packets_in": 2,
+     "packets_out": 2,
+     "handshake": "complete",
+     "fingerprint_match": false
+    },
+    "streams": {
+     "in": {
+      "sent": 593,
+      "received": 593,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "107": 593
+      },
+      "first_ts": 0.021586894989013672,
+      "last_ts": 11.862167119979858,
+      "dest": [
+       "172.30.1.20:10774"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.16,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 592,
+      "received": 592,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "107": 592
+      },
+      "first_ts": 0.042500972747802734,
+      "last_ts": 11.862611055374146,
+      "dest": [
+       "172.30.1.10:10196"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.09,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters wa-dtls-0000001b: rx 543 (lost 0), tx 542"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "767aedb3-3a36-4eb5-ba66-0d663ff38635",
+    "link_id": "73011c4a-24a9-427d-a145-97fb57df6d12",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 106047488 106047488 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10678 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 106047488 106047490 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10556 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 592,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 592
+      },
+      "first_ts": 0.04313397407531738,
+      "last_ts": 11.863255977630615,
+      "dest": [
+       "172.30.2.20:10678"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.07,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 593,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 593
+      },
+      "first_ts": 0.022905826568603516,
+      "last_ts": 11.863265991210938,
+      "dest": [
+       "172.30.2.30:10556"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-0000001c: rx 542 (lost 0), tx 543"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "srtp_key_mismatch",
+   "sub_reason": "dtls_fingerprint",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:badkey",
+  "channel": "whatsapp",
+  "duration_s": 11.84390902519226,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "5a25540e-329e-44ec-8a11-3e942099db4f",
+    "link_id": "78c756bf-1d43-4c94-a4f7-ad1613bb4909",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1515889706 1515889706 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10784 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1515889706 1515889708 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10856 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 592,
+      "received": 592,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 592,
+      "srtp_auth_failures": 592,
+      "payload_types": {
+       "107": 592
+      },
+      "first_ts": 0.022444963455200195,
+      "last_ts": 11.842411041259766,
+      "dest": [
+       "172.30.1.20:10856"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.06,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": 0.022,
+      "srtp_diagnosis": "unknown_key"
+     },
+     "out": {
+      "sent": 567,
+      "received": 567,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 567,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 567
+      },
+      "first_ts": 0.5205390453338623,
+      "last_ts": 11.840557098388672,
+      "dest": [
+       "172.30.1.10:10784"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.23,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": false,
+    "notes": [
+     "SBC counters wa-sdes-00000019: rx 0 (lost 5483), tx 516"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "78c756bf-1d43-4c94-a4f7-ad1613bb4909",
+    "link_id": "5a25540e-329e-44ec-8a11-3e942099db4f",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 242953482 242953482 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10558 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 242953482 242953484 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10828 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 567,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 567
+      },
+      "first_ts": 0.5209479331970215,
+      "last_ts": 11.84078598022461,
+      "dest": [
+       "172.30.2.20:10558"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.04,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-0000001a: rx 516 (lost 0), tx 0"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "srtp_key_mismatch",
+   "sub_reason": "sdes_auth_failure",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:badsetup",
+  "channel": "whatsapp",
+  "duration_s": 11.85349702835083,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "dtls",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "010a02ff-3889-4027-9b24-077311ebdc92",
+    "link_id": "2fd9bf9d-313c-413e-9859-6a14bdb5ba92",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 365597573 365597573 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10318 UDP/TLS/RTP/SAVPF 107 0 101\na=connection:new\na=setup:active\na=fingerprint:SHA-256 EC:8E:84:52:88:8C:53:EC:B8:71:4A:12:70:4F:33:34:B7:93:35:1B:4D:01:F4:C0:EA:68:79:49:82:DB:6B:BE\na=ice-ufrag:78e553711fb6562d26788abd0916bcae\na=ice-pwd:3854edbf28d6c36a0d7a20d531df6bc9\na=candidate:Hac1e010a 1 UDP 2130706431 172.30.1.10 10318 typ host\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\na=rtcp-mux\n",
+    "answer_sdp": "v=0\no=- 365597573 365597575 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10490 UDP/TLS/RTP/SAVPF 107 0 101\na=connection:new\na=setup:passive\na=fingerprint:SHA-256 CF:5A:6A:5D:3B:09:AF:71:17:24:F3:0E:62:C9:50:8D:66:A0:AC:11:9B:4E:D1:A0:95:E4:12:00:30:32:5D:7B\na=ice-ufrag:614e58201728dba517411e2a4140b376\na=ice-pwd:527b65446b9e2ab40ff2854a5a3d4cd4\na=candidate:Hac1e0114 1 UDP 2130706431 172.30.1.20 10490 typ host\na=candidate:Hac1e0214 1 UDP 2130706431 172.30.2.20 10490 typ host\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\na=rtcp-mux\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "dtls"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {
+     "used": true,
+     "checks_sent": 2,
+     "checks_answered": 2,
+     "checks_received": 2,
+     "answers_sent": 2
+    },
+    "dtls": {
+     "used": true,
+     "packets_in": 0,
+     "packets_out": 0,
+     "handshake": "not_started",
+     "fingerprint_match": null
+    },
+    "streams": {
+     "in": {
+      "sent": 592,
+      "received": 592,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "107": 592
+      },
+      "first_ts": 0.02170705795288086,
+      "last_ts": 11.84168815612793,
+      "dest": [
+       "172.30.1.20:10490"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.15,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 591,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "107": 591
+      },
+      "first_ts": 0.04294300079345703,
+      "last_ts": 11.84274411201477,
+      "dest": [
+       "172.30.1.10:10318"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.16,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters wa-dtls-0000001d: rx 541 (lost 0), tx 540"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "2fd9bf9d-313c-413e-9859-6a14bdb5ba92",
+    "link_id": "010a02ff-3889-4027-9b24-077311ebdc92",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1322850293 1322850293 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10842 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1322850293 1322850295 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10878 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 591
+      },
+      "first_ts": 0.04372906684875488,
+      "last_ts": 11.84368109703064,
+      "dest": [
+       "172.30.2.20:10842"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.09,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 592,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 592
+      },
+      "first_ts": 0.023290157318115234,
+      "last_ts": 11.843019962310791,
+      "dest": [
+       "172.30.2.30:10878"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-0000001e: rx 540 (lost 0), tx 541"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "srtp_key_mismatch",
+   "sub_reason": "dtls_handshake",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:codec",
+  "channel": "whatsapp",
+  "duration_s": null,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-461@172.30.1.11",
+    "link_id": null,
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 488,
+    "final_reason": "Not Acceptable Here",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/AVP 111 126\na=rtpmap:111 opus/48000/2\na=fmtp:111 useinbandfec=1\na=rtpmap:126 telephone-event/8000\na=sendrecv\n",
+    "answer_sdp": null,
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": null,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU",
+      "PCMA"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": null,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": []
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "unsupported_codec",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:dtmf_off",
+  "channel": "whatsapp",
+  "duration_s": 11.832247972488403,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "6beb3f2d-47f3-4b2c-9a51-f9542bc8d4df",
+    "link_id": "6ec67831-1376-4a1f-928a-5676d8095b17",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1658156907 1658156907 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10284 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1658156907 1658156909 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10690 RTP/SAVP 107 0\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ],
+     "dtmf": "inband"
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 591,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 591,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 591
+      },
+      "first_ts": 0.022340059280395508,
+      "last_ts": 11.822236061096191,
+      "dest": [
+       "172.30.1.20:10690"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.05,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 590,
+      "received": 590,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 590,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 590
+      },
+      "first_ts": 0.043315887451171875,
+      "last_ts": 11.823328971862793,
+      "dest": [
+       "172.30.1.10:10284"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.22,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-nodtmf-0000002f: rx 540 (lost 0), tx 539"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "6ec67831-1376-4a1f-928a-5676d8095b17",
+    "link_id": "6beb3f2d-47f3-4b2c-9a51-f9542bc8d4df",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 419389525 419389525 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10682 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 419389525 419389527 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10280 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 590,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 590
+      },
+      "first_ts": 0.044053077697753906,
+      "last_ts": 11.824029922485352,
+      "dest": [
+       "172.30.2.20:10682"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.03,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 591,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 591
+      },
+      "first_ts": 0.023752927780151367,
+      "last_ts": 11.82346796989441,
+      "dest": [
+       "172.30.2.30:10280"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000030: rx 539 (lost 0), tx 540"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "dtmf",
+   "sub_reason": "not_negotiated",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:dtmf_pt",
+  "channel": "whatsapp",
+  "duration_s": 12.006309032440186,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-1227@172.30.1.11",
+    "link_id": "f9cc86db-2d64-434c-955e-b71eb432785e",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1 3 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10846 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 601,
+      "received": 601,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 581,
+       "96": 20
+      },
+      "first_ts": 0.0019979476928710938,
+      "last_ts": 12.002175092697144,
+      "dest": [
+       "172.30.1.20:10846"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.05,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {
+       "96": 20
+      },
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 600,
+      "received": 600,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 600
+      },
+      "first_ts": 0.022511959075927734,
+      "last_ts": 12.002502918243408,
+      "dest": [
+       "172.30.1.11:20000"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.07,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters wa-sipp-00000031: rx 526 (lost 0), tx 525"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "f9cc86db-2d64-434c-955e-b71eb432785e",
+    "link_id": "1-1227@172.30.1.11",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1176535960 1176535960 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10774 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1176535960 1176535962 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10960 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 600,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 600
+      },
+      "first_ts": 0.023173809051513672,
+      "last_ts": 12.00320291519165,
+      "dest": [
+       "172.30.2.20:10774"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.06,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 581,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 581
+      },
+      "first_ts": 0.0028510093688964844,
+      "last_ts": 12.003042936325073,
+      "dest": [
+       "172.30.2.30:10960"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000032: rx 525 (lost 0), tx 506"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "dtmf",
+   "sub_reason": "event_pt_mismatch",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:early_blocked",
+  "channel": "whatsapp",
+  "duration_s": 7.825576066970825,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1524b8c1-090f-4066-8c6c-697139ff02dc",
+    "link_id": "cfdb278b-df4b-4380-99b9-a3a0dc98e25d",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1517458478 1517458478 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10986 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1517458478 1517458480 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10446 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": "v=0\no=- 1517458478 1517458480 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10446 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "early_ts": -4.0041069984436035,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 391,
+      "received": 391,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 391,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 391
+      },
+      "first_ts": 0.021027088165283203,
+      "last_ts": 7.820968151092529,
+      "dest": [
+       "172.30.1.20:10446"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.15,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 1,
+      "dtmf_events": {},
+      "early_sent": 0,
+      "early_received": 0,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 490,
+      "received": 370,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 370,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 370
+      },
+      "first_ts": 0.4421420097351074,
+      "last_ts": 7.82200813293457,
+      "dest": [
+       "172.30.1.10:10986"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.16,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": 200,
+      "early_received": 0,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-early-00000035: rx 341 (lost 0), tx 540"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "cfdb278b-df4b-4380-99b9-a3a0dc98e25d",
+    "link_id": "1524b8c1-090f-4066-8c6c-697139ff02dc",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 305628722 305628722 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10932 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 305628722 305628724 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10774 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 390,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 390
+      },
+      "first_ts": 0.04239296913146973,
+      "last_ts": 7.822389841079712,
+      "dest": [
+       "172.30.2.20:10932"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.11,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 1,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 391,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 391
+      },
+      "first_ts": 0.02205801010131836,
+      "last_ts": 7.8218748569488525,
+      "dest": [
+       "172.30.2.30:10774"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000036: rx 340 (lost 0), tx 341"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "early_media",
+   "sub_reason": "blocked_before_answer",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:fw_both",
+  "channel": "whatsapp",
+  "duration_s": 11.84538197517395,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "8158b7d5-9d24-4893-8758-70c0569e9c55",
+    "link_id": "dddde8ff-ce31-4bb5-b3f8-3ac82c3d06e5",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1340607204 1340607204 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10634 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1340607204 1340607206 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10310 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 592,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 567,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [
+       "172.30.1.10:10634"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-sdes-00000014: rx 0 (lost 1), tx 517"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "dddde8ff-ce31-4bb5-b3f8-3ac82c3d06e5",
+    "link_id": "8158b7d5-9d24-4893-8758-70c0569e9c55",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 453409784 453409784 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10288 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 453409784 453409786 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10326 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 567,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 567
+      },
+      "first_ts": 0.521010160446167,
+      "last_ts": 11.840929985046387,
+      "dest": [
+       "172.30.2.20:10288"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.04,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000015: rx 517 (lost 0), tx 0"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "blocked_rtp",
+   "sub_reason": "firewall",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:fw_in",
+  "channel": "whatsapp",
+  "duration_s": 11.847420930862427,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "b508fe4e-c502-4de7-b871-1a1c9be1c7c7",
+    "link_id": "04b9a439-25bb-4aee-ab89-c5482b55cabb",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 2144405958 2144405958 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10142 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 2144405958 2144405960 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10950 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 592,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 567,
+      "received": 567,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 567,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 567
+      },
+      "first_ts": 0.5206680297851562,
+      "last_ts": 11.841170072555542,
+      "dest": [
+       "172.30.1.10:10142"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.24,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-sdes-00000012: rx 0 (lost 1), tx 517"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "04b9a439-25bb-4aee-ab89-c5482b55cabb",
+    "link_id": "b508fe4e-c502-4de7-b871-1a1c9be1c7c7",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 402746367 402746367 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10292 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 402746367 402746369 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10292 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 567,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 567
+      },
+      "first_ts": 0.5210509300231934,
+      "last_ts": 11.841018915176392,
+      "dest": [
+       "172.30.2.20:10292"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.18,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000013: rx 517 (lost 0), tx 0"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "blocked_rtp",
+   "sub_reason": "firewall",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:healthy_dtls",
+  "channel": "whatsapp",
+  "duration_s": 11.856781959533691,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "dtls",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "5e956845-2efc-40a2-b1ba-b04153050132",
+    "link_id": "39ef3b45-5a5d-4fd3-93d6-6c7176d62b04",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1125439065 1125439065 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10496 UDP/TLS/RTP/SAVPF 107 0 101\na=connection:new\na=setup:actpass\na=fingerprint:SHA-256 71:67:DC:38:31:F1:69:E5:B1:3F:48:F8:56:30:AC:23:9B:25:9A:3F:0F:B6:CE:57:7D:DB:D5:AF:C2:EB:DC:3D\na=ice-ufrag:28ba64be42337c7d47a2d8a10079ea1b\na=ice-pwd:3dd8463b2fb65af93b92574d7d60632f\na=candidate:Hac1e010a 1 UDP 2130706431 172.30.1.10 10496 typ host\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\na=rtcp-mux\n",
+    "answer_sdp": "v=0\no=- 1125439065 1125439067 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10906 UDP/TLS/RTP/SAVPF 107 0 101\na=connection:new\na=setup:active\na=fingerprint:SHA-256 26:6C:3A:07:5F:5B:24:8B:15:8E:21:5B:3C:97:B7:5C:01:44:0F:FC:AE:11:32:BB:60:6E:BE:DE:E3:72:9F:B1\na=ice-ufrag:79a710345f6dae9c1ec41efa31f9ae37\na=ice-pwd:58efaf3018784764192a27477e94b780\na=candidate:Hac1e0114 1 UDP 2130706431 172.30.1.20 10906 typ host\na=candidate:Hac1e0214 1 UDP 2130706431 172.30.2.20 10906 typ host\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\na=rtcp-mux\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "dtls"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {
+     "used": true,
+     "checks_sent": 2,
+     "checks_answered": 2,
+     "checks_received": 2,
+     "answers_sent": 2
+    },
+    "dtls": {
+     "used": true,
+     "packets_in": 2,
+     "packets_out": 2,
+     "handshake": "complete",
+     "fingerprint_match": true
+    },
+    "streams": {
+     "in": {
+      "sent": 592,
+      "received": 592,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "107": 592
+      },
+      "first_ts": 0.02152705192565918,
+      "last_ts": 11.841420888900757,
+      "dest": [
+       "172.30.1.20:10906"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.06,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 591,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "107": 591
+      },
+      "first_ts": 0.042649030685424805,
+      "last_ts": 11.842434883117676,
+      "dest": [
+       "172.30.1.10:10496"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.09,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters wa-dtls-00000010: rx 542 (lost 0), tx 541"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "39ef3b45-5a5d-4fd3-93d6-6c7176d62b04",
+    "link_id": "5e956845-2efc-40a2-b1ba-b04153050132",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1201834541 1201834541 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10152 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1201834541 1201834543 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10992 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 591
+      },
+      "first_ts": 0.043653011322021484,
+      "last_ts": 11.84361219406128,
+      "dest": [
+       "172.30.2.20:10152"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.06,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 592,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 592
+      },
+      "first_ts": 0.02326798439025879,
+      "last_ts": 11.843024969100952,
+      "dest": [
+       "172.30.2.30:10992"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000011: rx 541 (lost 0), tx 542"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "healthy",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:healthy_sdes",
+  "channel": "whatsapp",
+  "duration_s": 11.803778171539307,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "bb8b7f77-ceb6-41f1-9ee3-192bae9be2f3",
+    "link_id": "df8ba00c-6450-4547-8f2f-08fe001b8494",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 652614442 652614442 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10468 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 652614442 652614444 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10054 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 589,
+      "received": 589,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 589,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 589
+      },
+      "first_ts": 0.022671222686767578,
+      "last_ts": 11.782690048217773,
+      "dest": [
+       "172.30.1.20:10054"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.13,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 589,
+      "received": 588,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 588,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 588
+      },
+      "first_ts": 0.04383420944213867,
+      "last_ts": 11.78524112701416,
+      "dest": [
+       "172.30.1.10:10468"
+      ],
+      "icmp_unreachable": 2,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.25,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-sdes-0000000e: rx 539 (lost 0), tx 538"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "df8ba00c-6450-4547-8f2f-08fe001b8494",
+    "link_id": "bb8b7f77-ceb6-41f1-9ee3-192bae9be2f3",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 643833168 643833168 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10226 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 643833168 643833170 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10206 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 589,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 589
+      },
+      "first_ts": 0.045104026794433594,
+      "last_ts": 11.805168867111206,
+      "dest": [
+       "172.30.2.20:10226"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.16,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 589,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 589
+      },
+      "first_ts": 0.02482891082763672,
+      "last_ts": 11.784556865692139,
+      "dest": [
+       "172.30.2.30:10206"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-0000000f: rx 538 (lost 0), tx 539"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "healthy",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:hold",
+  "channel": "whatsapp",
+  "duration_s": 12.014843940734863,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-905@172.30.1.11",
+    "link_id": "c560f10b-136b-4c81-8a1c-d3c1b6fdfe5b",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1 3 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10512 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [
+     {
+      "ts": 5.006534099578857,
+      "sent_by": "far",
+      "status": 200,
+      "offer_sdp": "v=0\no=- 1 2 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=inactive\n",
+      "answer_sdp": "v=0\no=- 1 4 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10512 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=inactive\n"
+     }
+    ],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 245,
+      "received": 245,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 245
+      },
+      "first_ts": 0.11010003089904785,
+      "last_ts": 4.991200923919678,
+      "dest": [
+       "172.30.1.20:10512"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.88,
+      "source_changes": [],
+      "windows": [
+       {
+        "start": 0.0,
+        "end": 5.006534099578857,
+        "sent": 245,
+        "received": 245,
+        "dest": "172.30.1.20:10512",
+        "icmp_unreachable": 0
+       },
+       {
+        "start": 5.006534099578857,
+        "end": 14.014843940734863,
+        "sent": 0,
+        "received": 0,
+        "dest": null,
+        "icmp_unreachable": 0
+       }
+      ],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 244,
+      "received": 244,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 244
+      },
+      "first_ts": 0.13072609901428223,
+      "last_ts": 4.990786075592041,
+      "dest": [
+       "172.30.1.11:20000"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.07,
+      "source_changes": [],
+      "windows": [
+       {
+        "start": 0.0,
+        "end": 5.006534099578857,
+        "sent": 244,
+        "received": 244,
+        "dest": "172.30.1.11:20000",
+        "icmp_unreachable": 0
+       },
+       {
+        "start": 5.006534099578857,
+        "end": 14.014843940734863,
+        "sent": 0,
+        "received": 0,
+        "dest": null,
+        "icmp_unreachable": 0
+       }
+      ],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters wa-sipp-00000023: rx 245 (lost 0), tx 244"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "c560f10b-136b-4c81-8a1c-d3c1b6fdfe5b",
+    "link_id": "1-905@172.30.1.11",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 64050709 64050709 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10332 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 64050709 64050711 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10784 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 595,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 595
+      },
+      "first_ts": 0.1315469741821289,
+      "last_ts": 12.011644124984741,
+      "dest": [
+       "172.30.2.20:10332"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.03,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 245,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 245
+      },
+      "first_ts": 0.11116909980773926,
+      "last_ts": 4.992188930511475,
+      "dest": [
+       "172.30.2.30:10784"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000024: rx 531 (lost 0), tx 245"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "media_direction",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:late_oneway",
+  "channel": "whatsapp",
+  "duration_s": 11.837685108184814,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "d002c7a7-0504-4717-a0e9-87439c875607",
+    "link_id": "0fbba7b4-dc1c-43da-b022-07535cd171b8",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1310825840 1310825840 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10708 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1310825840 1310825842 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10526 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 591,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 591,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 591
+      },
+      "first_ts": 0.02213907241821289,
+      "last_ts": 11.822410106658936,
+      "dest": [
+       "172.30.1.20:10526"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.33,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 590,
+      "received": 251,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 251,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 251
+      },
+      "first_ts": 6.8231189250946045,
+      "last_ts": 11.82318902015686,
+      "dest": [
+       "172.30.1.10:10708"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.29,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 1,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-sdes-00000029: rx 542 (lost 0), tx 541"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "0fbba7b4-dc1c-43da-b022-07535cd171b8",
+    "link_id": "d002c7a7-0504-4717-a0e9-87439c875607",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 663721535 663721535 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10750 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 663721535 663721537 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10444 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 590,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 590
+      },
+      "first_ts": 0.04381895065307617,
+      "last_ts": 11.823832988739014,
+      "dest": [
+       "172.30.2.20:10750"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.22,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 591,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 591
+      },
+      "first_ts": 0.02352595329284668,
+      "last_ts": 11.823388814926147,
+      "dest": [
+       "172.30.2.30:10444"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-0000002a: rx 541 (lost 0), tx 542"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "blocked_rtp",
+   "sub_reason": "late_start",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:loss",
+  "channel": "whatsapp",
+  "duration_s": 11.851505041122437,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "853a5abc-8850-4916-8c82-1f110364ff83",
+    "link_id": "987c9df4-5b73-400d-83cd-ab614f775dc2",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1212312146 1212312146 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10446 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1212312146 1212312148 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10884 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 592,
+      "received": 544,
+      "lost": 48,
+      "loss_pct": 8.108108108108109,
+      "srtp_checked": 544,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 544
+      },
+      "first_ts": 0.021919965744018555,
+      "last_ts": 11.841852903366089,
+      "dest": [
+       "172.30.1.20:10884"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.11,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 591,
+      "received": 548,
+      "lost": 43,
+      "loss_pct": 7.2758037225042305,
+      "srtp_checked": 548,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 548
+      },
+      "first_ts": 0.04285097122192383,
+      "last_ts": 11.84276795387268,
+      "dest": [
+       "172.30.1.10:10446"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.17,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-sdes-00000021: rx 496 (lost 45), tx 541"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "987c9df4-5b73-400d-83cd-ab614f775dc2",
+    "link_id": "853a5abc-8850-4916-8c82-1f110364ff83",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1767203397 1767203397 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10596 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1767203397 1767203399 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10338 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 591
+      },
+      "first_ts": 0.043393850326538086,
+      "last_ts": 11.843421936035156,
+      "dest": [
+       "172.30.2.20:10596"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.03,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 592,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 592
+      },
+      "first_ts": 0.0231478214263916,
+      "last_ts": 11.842856884002686,
+      "dest": [
+       "172.30.2.30:10338"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000022: rx 541 (lost 0), tx 542"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "packet_loss",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:nat",
+  "channel": "whatsapp",
+  "duration_s": 11.888674974441528,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "0d57873f-a020-4088-8370-8fb847516d67",
+    "link_id": "927ad5cc-6560-42e5-b403-56e1344c99dc",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 422741369 422741369 IN IP4 192.168.77.10\ns=Asterisk\nc=IN IP4 192.168.77.10\nt=0 0\nm=audio 10070 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 422741369 422741371 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10736 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 594,
+      "received": 594,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 594,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 594
+      },
+      "first_ts": 0.022417068481445312,
+      "last_ts": 11.88388991355896,
+      "dest": [
+       "172.30.1.20:10736"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.6,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 593,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [
+       "192.168.77.10:10070"
+      ],
+      "icmp_unreachable": 17,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": []
+   },
+   {
+    "role": "internal",
+    "call_id": "927ad5cc-6560-42e5-b403-56e1344c99dc",
+    "link_id": "0d57873f-a020-4088-8370-8fb847516d67",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1036867937 1036867937 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10532 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1036867937 1036867939 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10314 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 593,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 593
+      },
+      "first_ts": 0.04421401023864746,
+      "last_ts": 11.884428977966309,
+      "dest": [
+       "172.30.2.20:10532"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.36,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 594,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 594
+      },
+      "first_ts": 0.023877859115600586,
+      "last_ts": 11.8853919506073,
+      "dest": [
+       "172.30.2.30:10314"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000017: rx 542 (lost 0), tx 543"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "blocked_rtp",
+   "sub_reason": "private_address",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:nat_rebind",
+  "channel": "whatsapp",
+  "duration_s": 11.833458185195923,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "06dd5bfa-96d9-4f60-8fa5-3afa30e8e7f2",
+    "link_id": "91fb2490-976d-47a2-8585-25c9fd45fb48",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1142236589 1142236589 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10310 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1142236589 1142236591 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10364 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 591,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 591,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 591
+      },
+      "first_ts": 0.022286176681518555,
+      "last_ts": 11.822259187698364,
+      "dest": [
+       "172.30.1.20:10364"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.16,
+      "source_changes": [
+       {
+        "ts": 5.862,
+        "src": "172.30.1.10:40337"
+       }
+      ],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 590,
+      "received": 290,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 290,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 290
+      },
+      "first_ts": 0.0432741641998291,
+      "last_ts": 5.823367118835449,
+      "dest": [
+       "172.30.1.10:10310"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.27,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-sdes-0000002b: rx 292 (lost 0), tx 540"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "91fb2490-976d-47a2-8585-25c9fd45fb48",
+    "link_id": "06dd5bfa-96d9-4f60-8fa5-3afa30e8e7f2",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 2108118009 2108118009 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10158 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 2108118009 2108118011 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10558 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 590,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 590
+      },
+      "first_ts": 0.044265031814575195,
+      "last_ts": 11.824230194091797,
+      "dest": [
+       "172.30.2.20:10158"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.08,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 292,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 292
+      },
+      "first_ts": 0.02397298812866211,
+      "last_ts": 5.843841075897217,
+      "dest": [
+       "172.30.2.30:10558"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-0000002c: rx 540 (lost 0), tx 292"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "blocked_rtp",
+   "sub_reason": "nat_rebinding",
+   "also": [
+    {
+     "cause": "blocked_rtp",
+     "sub_reason": "media_stopped"
+    }
+   ]
+  }
+ },
+ {
+  "call_id": "lab:partial_loss",
+  "channel": "whatsapp",
+  "duration_s": 11.846803903579712,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "c95462b7-a2ac-4f74-8096-c50ba02938e8",
+    "link_id": "89b7254b-cc7f-4c11-8536-0fe4583a8f0e",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 899032592 899032592 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10940 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 899032592 899032594 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10078 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 592,
+      "received": 491,
+      "lost": 101,
+      "loss_pct": 17.06081081081081,
+      "srtp_checked": 491,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 491
+      },
+      "first_ts": 0.02196192741394043,
+      "last_ts": 11.84185004234314,
+      "dest": [
+       "172.30.1.20:10078"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.17,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 1,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 591,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 591,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 591
+      },
+      "first_ts": 0.04299187660217285,
+      "last_ts": 11.842875957489014,
+      "dest": [
+       "172.30.1.10:10940"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.17,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-sdes-00000027: rx 440 (lost 101), tx 540"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "89b7254b-cc7f-4c11-8536-0fe4583a8f0e",
+    "link_id": "c95462b7-a2ac-4f74-8096-c50ba02938e8",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 570249023 570249023 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10138 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 570249023 570249025 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10352 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 591
+      },
+      "first_ts": 0.04391217231750488,
+      "last_ts": 11.843857049942017,
+      "dest": [
+       "172.30.2.20:10138"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.16,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 592,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 592
+      },
+      "first_ts": 0.023585081100463867,
+      "last_ts": 11.843247175216675,
+      "dest": [
+       "172.30.2.30:10352"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000028: rx 540 (lost 0), tx 541"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "packet_loss",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:profile",
+  "channel": "whatsapp",
+  "duration_s": null,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-532@172.30.1.11",
+    "link_id": null,
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 488,
+    "final_reason": "Not Acceptable Here",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/SAVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=sendrecv\n",
+    "answer_sdp": null,
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": null,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": null,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": []
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "encryption_profile_mismatch",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:ptype",
+  "channel": "whatsapp",
+  "duration_s": 12.005528926849365,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-811@172.30.1.11",
+    "link_id": "050e134f-d108-4981-bdeb-6606f8939f6e",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1 3 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10168 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 595,
+      "received": 595,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "8": 595
+      },
+      "first_ts": 0.11004090309143066,
+      "last_ts": 11.991211891174316,
+      "dest": [
+       "172.30.1.20:10168"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.33,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 575,
+      "received": 575,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 575
+      },
+      "first_ts": 0.5203878879547119,
+      "last_ts": 12.000342845916748,
+      "dest": [
+       "172.30.1.11:20000"
+      ],
+      "icmp_unreachable": 2,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.31,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters wa-sipp-0000001f: rx 534 (lost 0), tx 513"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "050e134f-d108-4981-bdeb-6606f8939f6e",
+    "link_id": "1-811@172.30.1.11",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 2036495717 2036495717 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10432 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 2036495717 2036495719 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10122 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 575,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 575
+      },
+      "first_ts": 0.5210950374603271,
+      "last_ts": 12.001039981842041,
+      "dest": [
+       "172.30.2.20:10432"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.19,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000020: rx 513 (lost 0), tx 0"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "payload_type_mismatch",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:reinvite",
+  "channel": "whatsapp",
+  "duration_s": 12.014652967453003,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-976@172.30.1.11",
+    "link_id": "87f948e4-b8d4-4826-9a6c-ac30f042fc55",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1 3 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10714 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [
+     {
+      "ts": 5.0069029331207275,
+      "sent_by": "far",
+      "status": 200,
+      "offer_sdp": "v=0\no=- 1 2 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 39000 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=sendrecv\n",
+      "answer_sdp": "v=0\no=- 1 4 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10714 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n"
+     }
+    ],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 596,
+      "received": 596,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 596
+      },
+      "first_ts": 0.11070394515991211,
+      "last_ts": 12.011628150939941,
+      "dest": [
+       "172.30.1.20:10714"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 1.94,
+      "source_changes": [],
+      "windows": [
+       {
+        "start": 0.0,
+        "end": 5.0069029331207275,
+        "sent": 245,
+        "received": 245,
+        "dest": "172.30.1.20:10714",
+        "icmp_unreachable": 0
+       },
+       {
+        "start": 5.0069029331207275,
+        "end": 14.014652967453003,
+        "sent": 351,
+        "received": 351,
+        "dest": "172.30.1.20:10714",
+        "icmp_unreachable": 0
+       }
+      ],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 595,
+      "received": 244,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 244
+      },
+      "first_ts": 0.13155508041381836,
+      "last_ts": 4.991353988647461,
+      "dest": [
+       "172.30.1.11:39000",
+       "172.30.1.11:20000"
+      ],
+      "icmp_unreachable": 25,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.06,
+      "source_changes": [],
+      "windows": [
+       {
+        "start": 0.0,
+        "end": 5.0069029331207275,
+        "sent": 244,
+        "received": 244,
+        "dest": "172.30.1.11:20000",
+        "icmp_unreachable": 0
+       },
+       {
+        "start": 5.0069029331207275,
+        "end": 14.014652967453003,
+        "sent": 351,
+        "received": 0,
+        "dest": "172.30.1.11:39000",
+        "icmp_unreachable": 25
+       }
+      ],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters wa-sipp-00000025: rx 534 (lost 0), tx 533"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "87f948e4-b8d4-4826-9a6c-ac30f042fc55",
+    "link_id": "1-976@172.30.1.11",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 2126432163 2126432163 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10214 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 2126432163 2126432165 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10560 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 595,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 595
+      },
+      "first_ts": 0.1318950653076172,
+      "last_ts": 12.01188588142395,
+      "dest": [
+       "172.30.2.20:10214"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.05,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 596,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 596
+      },
+      "first_ts": 0.11144089698791504,
+      "last_ts": 12.012271881103516,
+      "dest": [
+       "172.30.2.30:10560"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000026: rx 533 (lost 0), tx 534"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "reinvite_media_loss",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:rtcp_only",
+  "channel": "whatsapp",
+  "duration_s": 11.832373857498169,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "6b431d4f-2a90-490e-8600-43ac595bb29b",
+    "link_id": "2b09a4bb-08ce-49a3-87cb-774770018efa",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 858846038 858846038 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10560 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 858846038 858846040 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10956 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 591,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 566,
+      "received": 566,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 566,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 566
+      },
+      "first_ts": 0.5206589698791504,
+      "last_ts": 11.820202827453613,
+      "dest": [
+       "172.30.1.10:10560"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.21,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-sdes-00000033: rx 0 (lost 1), tx 518"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "2b09a4bb-08ce-49a3-87cb-774770018efa",
+    "link_id": "6b431d4f-2a90-490e-8600-43ac595bb29b",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 115209558 115209558 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10368 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 115209558 115209560 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10832 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 566,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 566
+      },
+      "first_ts": 0.5211398601531982,
+      "last_ts": 11.820958852767944,
+      "dest": [
+       "172.30.2.20:10368"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.16,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000034: rx 518 (lost 0), tx 0"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "blocked_rtp",
+   "sub_reason": "rtcp_only",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:s2_badfp",
+  "channel": "whatsapp",
+  "duration_s": 11.830682039260864,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-kamailio-rtpengine",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "dtls",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "a1093c73-f46e-4b6b-82cd-dcb076794f63",
+    "link_id": "a1093c73-f46e-4b6b-82cd-dcb076794f63",
+    "sbc_ip": "172.30.1.21",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1189400107 1189400107 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10248 UDP/TLS/RTP/SAVPF 107 0 101\na=connection:new\na=setup:actpass\na=fingerprint:SHA-256 00:AE:7B:6F:4A:A2:2B:50:DB:7C:24:29:35:49:1F:02:A3:8B:EE:20:12:B4:79:B8:CF:C2:D3:C2:A8:03:E0:02\na=ice-ufrag:0038021f40c23b3054a7f82b3b311694\na=ice-pwd:172005197a7335485bedcfa830fb39ee\na=candidate:Hac1e010a 1 UDP 2130706431 172.30.1.10 10248 typ host\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\na=rtcp-mux\n",
+    "answer_sdp": "v=0\no=- 1189400107 1189400109 IN IP4 172.30.1.21\ns=Asterisk\nc=IN IP4 172.30.1.21\nt=0 0\nm=audio 30852 UDP/TLS/RTP/SAVPF 0 101\na=maxptime:140\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=sendrecv\na=rtcp:30853\na=setup:active\na=fingerprint:sha-256 AA:16:59:AF:E0:33:E0:7D:22:2F:5E:47:B0:18:38:E0:36:A8:BD:CA:07:13:CF:74:0F:0B:9F:42:E4:9B:49:90\na=tls-id:76c2f8c56f443b97ace26cf4ec50817c\na=ptime:20\na=ice-ufrag:kbWMDXac\na=ice-pwd:NH8I0K0v9N1y3JZuJDg36KORl6\na=candidate:U1x1sBVP8cfL65lk 1 UDP 2130706431 172.30.1.21 30852 typ host\na=candidate:U1x1sBVP8cfL65lk 2 UDP 2130706430 172.30.1.21 30853 typ host\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "dtls"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {
+     "used": true,
+     "checks_sent": 2,
+     "checks_answered": 2,
+     "checks_received": 3,
+     "answers_sent": 3
+    },
+    "dtls": {
+     "used": true,
+     "packets_in": 16,
+     "packets_out": 1,
+     "handshake": "complete",
+     "fingerprint_match": false
+    },
+    "streams": {
+     "in": {
+      "sent": 591,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 591
+      },
+      "first_ts": 0.021567106246948242,
+      "last_ts": 11.821528911590576,
+      "dest": [
+       "172.30.1.21:30852"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.15,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": []
+   },
+   {
+    "role": "internal",
+    "call_id": "a1093c73-f46e-4b6b-82cd-dcb076794f63",
+    "link_id": "a1093c73-f46e-4b6b-82cd-dcb076794f63",
+    "sbc_ip": "172.30.2.21",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1189400107 1189400107 IN IP4 172.30.2.21\ns=Asterisk\nc=IN IP4 172.30.2.21\nt=0 0\nm=audio 30626 RTP/AVP 107 0 101\na=connection:new\na=maxptime:60\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=sendrecv\na=rtcp:30627\na=rtcp-mux\na=ptime:20\n",
+    "answer_sdp": "v=0\no=- 1189400107 1189400109 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10438 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 566,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 566
+      },
+      "first_ts": 0.520880937576294,
+      "last_ts": 11.8208749294281,
+      "dest": [
+       "172.30.2.21:30626"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.31,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": []
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "srtp_key_mismatch",
+   "sub_reason": "dtls_fingerprint",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:s2_codec_port0",
+  "channel": "whatsapp",
+  "duration_s": 2.005981922149658,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-kamailio-rtpengine",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-1664@172.30.1.11",
+    "link_id": "1-1664@172.30.1.11",
+    "sbc_ip": "172.30.1.21",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/AVP 111 126\na=rtpmap:111 opus/48000/2\na=fmtp:111 useinbandfec=1\na=rtpmap:126 telephone-event/8000\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.21\ns=-\nc=IN IP4 172.30.1.21\nt=0 0\nm=audio 0 RTP/AVP 111\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 0,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": []
+   },
+   {
+    "role": "internal",
+    "call_id": "1-1664@172.30.1.11",
+    "link_id": "1-1664@172.30.1.11",
+    "sbc_ip": "172.30.2.21",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.2.21\ns=-\nc=IN IP4 172.30.2.21\nt=0 0\nm=audio 30716 RTP/AVP 111 126\na=rtpmap:111 opus/48000/2\na=fmtp:111 useinbandfec=1\na=rtpmap:126 telephone-event/8000\na=sendrecv\na=rtcp:30717\n",
+    "answer_sdp": "v=0\no=- 1 1 IN IP4 172.30.2.31\ns=-\nc=IN IP4 172.30.2.31\nt=0 0\nm=audio 0 RTP/AVP 0\na=rtpmap:0 PCMU/8000\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": []
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "unsupported_codec",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:s2_healthy_dtls",
+  "channel": "whatsapp",
+  "duration_s": 11.866388082504272,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-kamailio-rtpengine",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "dtls",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1",
+    "link_id": "7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1",
+    "sbc_ip": "172.30.1.21",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 908520571 908520571 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10820 UDP/TLS/RTP/SAVPF 107 0 101\na=connection:new\na=setup:actpass\na=fingerprint:SHA-256 CD:3C:E2:7A:5D:BE:20:82:BB:59:97:ED:9C:5D:32:81:2A:11:B3:CF:30:13:96:6E:80:C0:D5:83:CF:3B:FF:BA\na=ice-ufrag:47fcf78f5467cf304dc66a700f34c5c4\na=ice-pwd:1b6d2f263fa3e6a408ba52824c72e777\na=candidate:Hac1e010a 1 UDP 2130706431 172.30.1.10 10820 typ host\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\na=rtcp-mux\n",
+    "answer_sdp": "v=0\no=- 908520571 908520573 IN IP4 172.30.1.21\ns=Asterisk\nc=IN IP4 172.30.1.21\nt=0 0\nm=audio 30252 UDP/TLS/RTP/SAVPF 0 101\na=maxptime:140\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=sendrecv\na=rtcp:30253\na=setup:active\na=fingerprint:sha-256 AA:16:59:AF:E0:33:E0:7D:22:2F:5E:47:B0:18:38:E0:36:A8:BD:CA:07:13:CF:74:0F:0B:9F:42:E4:9B:49:90\na=tls-id:90b2f9b55b3570a91c0ed1b88bbdb61d\na=ptime:20\na=ice-ufrag:tE3paw6p\na=ice-pwd:r7kRamDzvoRcB11G8FEID8pIQF\na=candidate:U1x1sBVP8cfL65lk 1 UDP 2130706431 172.30.1.21 30252 typ host\na=candidate:U1x1sBVP8cfL65lk 2 UDP 2130706430 172.30.1.21 30253 typ host\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "dtls"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {
+     "used": true,
+     "checks_sent": 2,
+     "checks_answered": 2,
+     "checks_received": 3,
+     "answers_sent": 3
+    },
+    "dtls": {
+     "used": true,
+     "packets_in": 2,
+     "packets_out": 2,
+     "handshake": "complete",
+     "fingerprint_match": true
+    },
+    "streams": {
+     "in": {
+      "sent": 593,
+      "received": 593,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 593
+      },
+      "first_ts": 0.021236181259155273,
+      "last_ts": 11.861428022384644,
+      "dest": [
+       "172.30.1.21:30252"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.08,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 592,
+      "received": 592,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 592
+      },
+      "first_ts": 0.04177212715148926,
+      "last_ts": 11.861747026443481,
+      "dest": [
+       "172.30.1.10:10820"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.08,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": []
+   },
+   {
+    "role": "internal",
+    "call_id": "7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1",
+    "link_id": "7c71de45-9cfc-4c6f-9239-cb5e4c5c4cc1",
+    "sbc_ip": "172.30.2.21",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 908520571 908520571 IN IP4 172.30.2.21\ns=Asterisk\nc=IN IP4 172.30.2.21\nt=0 0\nm=audio 30026 RTP/AVP 107 0 101\na=connection:new\na=maxptime:60\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=sendrecv\na=rtcp:30027\na=rtcp-mux\na=ptime:20\n",
+    "answer_sdp": "v=0\no=- 908520571 908520573 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10792 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 592,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 592
+      },
+      "first_ts": 0.04289412498474121,
+      "last_ts": 11.862869024276733,
+      "dest": [
+       "172.30.2.21:30026"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.08,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 593,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 593
+      },
+      "first_ts": 0.022617101669311523,
+      "last_ts": 11.862715005874634,
+      "dest": [
+       "172.30.2.30:10792"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": []
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "healthy",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:silent",
+  "channel": "whatsapp",
+  "duration_s": 12.005396127700806,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-672@172.30.1.11",
+    "link_id": null,
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1 3 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10674 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 0,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters wa-silent-00000018: rx 0 (lost 0), tx 0"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "blocked_rtp",
+   "sub_reason": "nobody_sent",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:srtp_rekey",
+  "channel": "whatsapp",
+  "duration_s": 12.01427698135376,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-1430@172.30.1.11",
+    "link_id": "6bbb989f-f7b2-41b6-a604-e3d6c8172fb4",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/SAVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1 3 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10766 RTP/SAVP 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [
+     {
+      "ts": 5.006779909133911,
+      "sent_by": "far",
+      "status": 200,
+      "offer_sdp": "v=0\no=- 1 2 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/SAVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=sendrecv\n",
+      "answer_sdp": "v=0\no=- 1 4 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10766 RTP/SAVP 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n"
+     }
+    ],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 601,
+      "received": 601,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 601,
+      "srtp_auth_failures": 350,
+      "payload_types": {
+       "0": 601
+      },
+      "first_ts": 0.0023088455200195312,
+      "last_ts": 12.002389907836914,
+      "dest": [
+       "172.30.1.20:10766"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.03,
+      "source_changes": [],
+      "windows": [
+       {
+        "start": 0.0,
+        "end": 5.006779909133911,
+        "sent": 251,
+        "received": 251,
+        "dest": "172.30.1.20:10766",
+        "icmp_unreachable": 0
+       },
+       {
+        "start": 5.006779909133911,
+        "end": 14.01427698135376,
+        "sent": 350,
+        "received": 350,
+        "dest": "172.30.1.20:10766",
+        "icmp_unreachable": 0
+       }
+      ],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": 5.022,
+      "srtp_diagnosis": "previous_key"
+     },
+     "out": {
+      "sent": 600,
+      "received": 600,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 600,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "0": 600
+      },
+      "first_ts": 0.02297687530517578,
+      "last_ts": 12.002970933914185,
+      "dest": [
+       "172.30.1.11:20000"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.07,
+      "source_changes": [],
+      "windows": [
+       {
+        "start": 0.0,
+        "end": 5.006779909133911,
+        "sent": 250,
+        "received": 250,
+        "dest": "172.30.1.11:20000",
+        "icmp_unreachable": 0
+       },
+       {
+        "start": 5.006779909133911,
+        "end": 14.01427698135376,
+        "sent": 350,
+        "received": 350,
+        "dest": "172.30.1.11:20000",
+        "icmp_unreachable": 0
+       }
+      ],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": [
+     "SBC counters wa-sdes-00000039: rx 251 (lost 249), tx 523"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "6bbb989f-f7b2-41b6-a604-e3d6c8172fb4",
+    "link_id": "1-1430@172.30.1.11",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 907604626 907604626 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10088 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 907604626 907604628 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10414 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 600,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 600
+      },
+      "first_ts": 0.0238339900970459,
+      "last_ts": 12.003877878189087,
+      "dest": [
+       "172.30.2.20:10088"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.03,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 251,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 251
+      },
+      "first_ts": 0.0035409927368164062,
+      "last_ts": 5.003565788269043,
+      "dest": [
+       "172.30.2.30:10414"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-0000003a: rx 523 (lost 0), tx 251"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "srtp_key_mismatch",
+   "sub_reason": "rekey_not_applied",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:srtp_roc",
+  "channel": "whatsapp",
+  "duration_s": 12.007590055465698,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-1350@172.30.1.11",
+    "link_id": "f25dfa0e-3d3d-4195-91ac-53bd4b6b0a1e",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/SAVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1 3 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10340 RTP/SAVP 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 601,
+      "received": 601,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 601,
+      "srtp_auth_failures": 365,
+      "payload_types": {
+       "0": 601
+      },
+      "first_ts": 0.0021469593048095703,
+      "last_ts": 12.002186059951782,
+      "dest": [
+       "172.30.1.20:10340"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.2,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": 4.722,
+      "srtp_diagnosis": "roc_behind"
+     },
+     "out": {
+      "sent": 600,
+      "received": 600,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 600,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "0": 600
+      },
+      "first_ts": 0.022721052169799805,
+      "last_ts": 12.002712965011597,
+      "dest": [
+       "172.30.1.11:20000"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.28,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": true,
+    "notes": []
+   },
+   {
+    "role": "internal",
+    "call_id": "f25dfa0e-3d3d-4195-91ac-53bd4b6b0a1e",
+    "link_id": "1-1350@172.30.1.11",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1368357800 1368357800 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10002 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1368357800 1368357802 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10108 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 600,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 600
+      },
+      "first_ts": 0.023545026779174805,
+      "last_ts": 12.003574132919312,
+      "dest": [
+       "172.30.2.20:10002"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.2,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 236,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 236
+      },
+      "first_ts": 0.0033271312713623047,
+      "last_ts": 4.703434944152832,
+      "dest": [
+       "172.30.2.30:10108"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-00000038: rx 523 (lost 0), tx 236"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "srtp_key_mismatch",
+   "sub_reason": "roc_drift",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:tls_badfp",
+  "channel": "whatsapp",
+  "duration_s": 11.82699990272522,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "dtls",
+   "sip_transport": "tls"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "45f200c8-9c4c-4f5b-9de2-4ce6114ff1b7",
+    "link_id": "616374f5-7ea8-4af3-9e98-6f9cbce640fc",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 666166460 666166460 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10950 UDP/TLS/RTP/SAVPF 107 0 101\na=connection:new\na=setup:actpass\na=fingerprint:SHA-256 00:FC:A5:82:9F:9E:BB:9D:93:7D:81:58:2A:90:C2:26:C8:98:71:22:E0:A7:38:DB:2C:44:2E:10:A5:21:DE:6C\na=ice-ufrag:558e77be4e23800243a7b32a0d0a3bb9\na=ice-pwd:699f48052e7ae6a01fe8e324500bd628\na=candidate:Hac1e010a 1 UDP 2130706431 172.30.1.10 10950 typ host\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\na=rtcp-mux\n",
+    "answer_sdp": "v=0\no=- 666166460 666166462 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10202 UDP/TLS/RTP/SAVPF 107 0 101\na=connection:new\na=setup:active\na=fingerprint:SHA-256 F1:87:C8:3F:64:3A:83:12:85:59:9A:0A:EA:B9:DC:A5:0D:02:E3:61:7F:45:EA:47:70:F1:EB:4F:BE:A3:4C:3B\na=ice-ufrag:540235db29a450d358b59d6a3cd95260\na=ice-pwd:2d05bf5b35568c6f1bfab0fe40590482\na=candidate:Hac1e0114 1 UDP 2130706431 172.30.1.20 10202 typ host\na=candidate:Hac1e0214 1 UDP 2130706431 172.30.2.20 10202 typ host\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\na=rtcp-mux\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "dtls"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {
+     "used": true,
+     "checks_sent": 2,
+     "checks_answered": 2,
+     "checks_received": 2,
+     "answers_sent": 2
+    },
+    "dtls": {
+     "used": true,
+     "packets_in": 2,
+     "packets_out": 2,
+     "handshake": "complete",
+     "fingerprint_match": false
+    },
+    "streams": {
+     "in": {
+      "sent": 591,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "107": 591
+      },
+      "first_ts": 0.023852825164794922,
+      "last_ts": 11.82374095916748,
+      "dest": [
+       "172.30.1.20:10202"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.06,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 590,
+      "received": 590,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "107": 590
+      },
+      "first_ts": 0.04509687423706055,
+      "last_ts": 11.825094938278198,
+      "dest": [
+       "172.30.1.10:10950"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.14,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SIP read from the SBC log (SIP over TLS is not readable in a capture)",
+     "SBC counters wa-dtls-00000041: rx 541 (lost 0), tx 540"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "616374f5-7ea8-4af3-9e98-6f9cbce640fc",
+    "link_id": "45f200c8-9c4c-4f5b-9de2-4ce6114ff1b7",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1053235948 1053235948 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10458 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1053235948 1053235950 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10382 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 590,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 590
+      },
+      "first_ts": 0.0457761287689209,
+      "last_ts": 11.825777053833008,
+      "dest": [
+       "172.30.2.20:10458"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.14,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 591,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 591
+      },
+      "first_ts": 0.02540302276611328,
+      "last_ts": 11.82499098777771,
+      "dest": [
+       "172.30.2.30:10382"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SIP read from the SBC log (SIP over TLS is not readable in a capture)",
+     "SBC counters agent-00000042: rx 540 (lost 0), tx 541"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "srtp_key_mismatch",
+   "sub_reason": "dtls_fingerprint",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:tls_badkey",
+  "channel": "whatsapp",
+  "duration_s": 11.819000005722046,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "sdes",
+   "sip_transport": "tls"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "3eb5cf2a-758c-4103-9c70-67d70ccce320",
+    "link_id": "d0b8b92a-a2df-467c-b43f-15ecf9a86c24",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1215681198 1215681198 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10304 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1215681198 1215681200 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10778 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 588,
+      "received": 588,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 588,
+      "srtp_auth_failures": 588,
+      "payload_types": {
+       "107": 588
+      },
+      "first_ts": 0.05763697624206543,
+      "last_ts": 11.797350883483887,
+      "dest": [
+       "172.30.1.20:10778"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.09,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": 0.058,
+      "srtp_diagnosis": "unknown_key"
+     },
+     "out": {
+      "sent": 565,
+      "received": 565,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 565,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 565
+      },
+      "first_ts": 0.5202529430389404,
+      "last_ts": 11.800065994262695,
+      "dest": [
+       "172.30.1.10:10304"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.31,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": false,
+    "notes": [
+     "SIP read from the SBC log (SIP over TLS is not readable in a capture)",
+     "SBC counters wa-sdes-0000003f: rx 0 (lost 610), tx 515"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "d0b8b92a-a2df-467c-b43f-15ecf9a86c24",
+    "link_id": "3eb5cf2a-758c-4103-9c70-67d70ccce320",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1288194752 1288194752 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10524 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1288194752 1288194754 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10674 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 566,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 566
+      },
+      "first_ts": 0.5208971500396729,
+      "last_ts": 11.820950984954834,
+      "dest": [
+       "172.30.2.20:10524"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.05,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SIP read from the SBC log (SIP over TLS is not readable in a capture)",
+     "SBC counters agent-00000040: rx 515 (lost 0), tx 0"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "srtp_key_mismatch",
+   "sub_reason": "sdes_auth_failure",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:tls_codec",
+  "channel": "whatsapp",
+  "duration_s": null,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "tls"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "18e2f611-ac84-48e4-a28f-16b0f9ad2a91",
+    "link_id": null,
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 488,
+    "final_reason": "Not Acceptable Here",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 114582051 114582051 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10470 RTP/SAVP 9 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:9 G722/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": null,
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": null,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": null,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SIP read from the SBC log (SIP over TLS is not readable in a capture)"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "unsupported_codec",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:tls_fw_in",
+  "channel": "whatsapp",
+  "duration_s": 11.83899998664856,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "tls"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "fffd2d74-a830-4453-86eb-edc1a1c288f1",
+    "link_id": "1afedd03-990b-4906-8e97-643d5f223449",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 933870437 933870437 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10364 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 933870437 933870439 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10700 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 591,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 567,
+      "received": 566,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 566,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 566
+      },
+      "first_ts": 0.5205090045928955,
+      "last_ts": 11.82037901878357,
+      "dest": [
+       "172.30.1.10:10364"
+      ],
+      "icmp_unreachable": 2,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.31,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SIP read from the SBC log (SIP over TLS is not readable in a capture)",
+     "SBC counters wa-sdes-0000003d: rx 0 (lost 1), tx 517"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "1afedd03-990b-4906-8e97-643d5f223449",
+    "link_id": "fffd2d74-a830-4453-86eb-edc1a1c288f1",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1401045530 1401045530 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10238 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1401045530 1401045532 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10320 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 567,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 567
+      },
+      "first_ts": 0.5211060047149658,
+      "last_ts": 11.841036796569824,
+      "dest": [
+       "172.30.2.20:10238"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.05,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SIP read from the SBC log (SIP over TLS is not readable in a capture)",
+     "SBC counters agent-0000003e: rx 517 (lost 0), tx 0"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "blocked_rtp",
+   "sub_reason": "firewall",
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:tls_healthy_sdes",
+  "channel": "whatsapp",
+  "duration_s": 11.82699990272522,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "tls"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "331b45f3-2720-457c-b019-0a003a0e87f3",
+    "link_id": "5100088e-dd8f-4f65-98be-b2cab72d5436",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 813251466 813251466 IN IP4 172.30.1.10\ns=Asterisk\nc=IN IP4 172.30.1.10\nt=0 0\nm=audio 10842 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 813251466 813251468 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10208 RTP/SAVP 107 0 101\na=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:REDACTED\na=rtpmap:107 opus/48000/2\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:60\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "OPUS",
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "sdes"
+     ],
+     "crypto_suites": [
+      "AES_CM_128_HMAC_SHA1_80",
+      "AES_CM_128_HMAC_SHA1_32"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 591,
+      "received": 591,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 591,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 591
+      },
+      "first_ts": 0.02336597442626953,
+      "last_ts": 11.823237895965576,
+      "dest": [
+       "172.30.1.20:10208"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.06,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 590,
+      "received": 590,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": 590,
+      "srtp_auth_failures": 0,
+      "payload_types": {
+       "107": 590
+      },
+      "first_ts": 0.044332027435302734,
+      "last_ts": 11.824259996414185,
+      "dest": [
+       "172.30.1.10:10842"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.12,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SIP read from the SBC log (SIP over TLS is not readable in a capture)",
+     "SBC counters wa-sdes-0000003b: rx 541 (lost 0), tx 540"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "5100088e-dd8f-4f65-98be-b2cab72d5436",
+    "link_id": "331b45f3-2720-457c-b019-0a003a0e87f3",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1328069798 1328069798 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10238 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1328069798 1328069800 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10736 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 590,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 590
+      },
+      "first_ts": 0.04404306411743164,
+      "last_ts": 11.824037075042725,
+      "dest": [
+       "172.30.2.20:10238"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.07,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 591,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 591
+      },
+      "first_ts": 0.02372002601623535,
+      "last_ts": 11.823368072509766,
+      "dest": [
+       "172.30.2.30:10736"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SIP read from the SBC log (SIP over TLS is not readable in a capture)",
+     "SBC counters agent-0000003c: rx 540 (lost 0), tx 541"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "healthy",
+   "sub_reason": null,
+   "also": []
+  }
+ },
+ {
+  "call_id": "lab:two_faults",
+  "channel": "whatsapp",
+  "duration_s": 12.009083032608032,
+  "ended_by": null,
+  "tags": {
+   "sbc": "lab-asterisk-20",
+   "site": "lab",
+   "endpoint": "asterisk-agent",
+   "key_exchange": "none",
+   "sip_transport": "udp"
+  },
+  "legs": [
+   {
+    "role": "external",
+    "call_id": "1-1124@172.30.1.11",
+    "link_id": "5171dac6-ffe8-47a3-80b7-9c2fd5bad785",
+    "sbc_ip": "172.30.1.20",
+    "offerer": "far",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 1 1 IN IP4 172.30.1.11\ns=-\nc=IN IP4 172.30.1.11\nt=0 0\nm=audio 20000 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 1 3 IN IP4 172.30.1.20\ns=Asterisk\nc=IN IP4 172.30.1.20\nt=0 0\nm=audio 10124 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.1.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": 596,
+      "received": 596,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "8": 596
+      },
+      "first_ts": 0.10934209823608398,
+      "last_ts": 12.007858037948608,
+      "dest": [
+       "172.30.1.20:10124"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 1.93,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 575,
+      "received": 0,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [
+       "172.30.1.11:20000"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 0,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters wa-sipp-0000002d: rx 532 (lost 0), tx 512"
+    ]
+   },
+   {
+    "role": "internal",
+    "call_id": "5171dac6-ffe8-47a3-80b7-9c2fd5bad785",
+    "link_id": "1-1124@172.30.1.11",
+    "sbc_ip": "172.30.2.20",
+    "offerer": "sbc",
+    "final_status": 200,
+    "final_reason": "OK",
+    "challenged": false,
+    "warnings": [],
+    "offer_sdp": "v=0\no=- 777598751 777598751 IN IP4 172.30.2.20\ns=Asterisk\nc=IN IP4 172.30.2.20\nt=0 0\nm=audio 10330 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "answer_sdp": "v=0\no=- 777598751 777598753 IN IP4 172.30.2.30\ns=Asterisk\nc=IN IP4 172.30.2.30\nt=0 0\nm=audio 10496 RTP/AVP 0 101\na=rtpmap:0 PCMU/8000\na=rtpmap:101 telephone-event/8000\na=fmtp:101 0-16\na=ptime:20\na=maxptime:140\na=sendrecv\n",
+    "rejection_sdp": null,
+    "early_sdp": null,
+    "early_ts": null,
+    "ack_received": true,
+    "reinvites": [],
+    "answerer_capabilities": {
+     "codecs": [
+      "PCMU"
+     ],
+     "srtp_modes": [
+      "none"
+     ]
+    },
+    "reachable_networks": [
+     "172.30.2.0/24"
+    ],
+    "ice": {},
+    "dtls": {},
+    "streams": {
+     "in": {
+      "sent": null,
+      "received": 575,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {
+       "0": 575
+      },
+      "first_ts": 0.5209159851074219,
+      "last_ts": 12.000887155532837,
+      "dest": [
+       "172.30.2.20:10330"
+      ],
+      "icmp_unreachable": 0,
+      "silent_fraction": 0.0,
+      "jitter_ms": 0.09,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": 2,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     },
+     "out": {
+      "sent": 0,
+      "received": null,
+      "lost": null,
+      "loss_pct": null,
+      "srtp_checked": null,
+      "srtp_auth_failures": null,
+      "payload_types": {},
+      "first_ts": null,
+      "last_ts": null,
+      "dest": [],
+      "icmp_unreachable": 0,
+      "silent_fraction": null,
+      "jitter_ms": null,
+      "source_changes": [],
+      "windows": [],
+      "rtcp_received": null,
+      "dtmf_events": {},
+      "early_sent": null,
+      "early_received": null,
+      "srtp_first_failure_ts": null,
+      "srtp_diagnosis": null
+     }
+    },
+    "sdes_keys_match": null,
+    "notes": [
+     "SBC counters agent-0000002e: rx 512 (lost 0), tx 0"
+    ]
+   }
+  ],
+  "source": "lab",
+  "expected": {
+   "cause": "payload_type_mismatch",
+   "sub_reason": null,
+   "also": [
+    {
+     "cause": "blocked_rtp",
+     "sub_reason": "firewall"
+    }
+   ]
+  }
+ }
+]

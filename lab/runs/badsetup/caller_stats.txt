@@ -1,0 +1,9 @@
+
+                                             ...........Receive......... .........Transmit..........
+ BridgeId ChannelId ........ UpTime.. Codec.   Count    Lost Pct  Jitter   Count    Lost Pct  Jitter RTT....
+ ===========================================================================================================
+
+          kam-dtls-0000000a  00:00:11 opus      547       0    0   0.000    548       0    0   0.000   0.000
+
+Objects found: 1
+

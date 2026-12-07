@@ -1,0 +1,303 @@
+[2026-12-06 21:59:33.799] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (782 bytes) from UDP:172.30.1.5:5060 --->
+INVITE sip:srtp_rekey@172.30.1.5:5060 SIP/2.0
+Record-Route: <sip:172.30.1.5;lr=on;ftag=1430SIPpTag001>
+Via: SIP/2.0/UDP 172.30.1.5;branch=z9hG4bK92aa.386c4a8e7bdb902f93b5d5002e5e893b.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-1430-1-0
+From: "WhatsApp" <sip:caller@172.30.1.11:5060>;tag=1430SIPpTag001
+To: <sip:srtp_rekey@172.30.1.5:5060>
+Call-ID: 1-1430@172.30.1.11
+CSeq: 1 INVITE
+Contact: <sip:caller@172.30.1.11:5060>
+Max-Forwards: 69
+Content-Type: application/sdp
+Content-Length:   250
+X-Lab-Profile: sdes
+
+v=0
+o=- 1 1 IN IP4 172.30.1.11
+s=-
+c=IN IP4 172.30.1.11
+t=0 0
+m=audio 20000 RTP/SAVP 0 101
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:WnQ0dFhKcGhIcXhGNUt3ZXJ3NlVvc2hxbm1QTXJ6
+a=sendrecv
+
+[2026-12-06 21:59:33.799] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (474 bytes) to UDP:172.30.1.5:5060 --->
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 172.30.1.5;rport=5060;received=172.30.1.5;branch=z9hG4bK92aa.386c4a8e7bdb902f93b5d5002e5e893b.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-1430-1-0
+Record-Route: <sip:172.30.1.5:5060;lr;ftag=1430SIPpTag001>
+Call-ID: 1-1430@172.30.1.11
+From: "WhatsApp" <sip:caller@172.30.1.11>;tag=1430SIPpTag001
+To: <sip:srtp_rekey@172.30.1.5>
+CSeq: 1 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:59:33.801] VERBOSE[3745][C-0000001e] pbx.c: Executing [srtp_rekey@from-wa:1] NoOp("PJSIP/wa-sdes-00000039", "NET01 inbound 1-1430@172.30.1.11") in new stack
+[2026-12-06 21:59:33.802] VERBOSE[3745][C-0000001e] pbx.c: Executing [srtp_rekey@from-wa:2] Dial("PJSIP/wa-sdes-00000039", "PJSIP/agent,30,b(sbc-hdr^addhdr^1(1-1430@172.30.1.11))") in new stack
+[2026-12-06 21:59:33.803] VERBOSE[3745][C-0000001e] app_stack.c: PJSIP/agent-0000003a Internal Gosub(sbc-hdr,addhdr,1(1-1430@172.30.1.11)) start
+[2026-12-06 21:59:33.803] VERBOSE[3745][C-0000001e] pbx.c: Executing [addhdr@sbc-hdr:1] Set("PJSIP/agent-0000003a", "PJSIP_HEADER(add,X-Orig-Call-ID)=1-1430@172.30.1.11") in new stack
+[2026-12-06 21:59:33.803] VERBOSE[3745][C-0000001e] pbx.c: Executing [addhdr@sbc-hdr:2] Return("PJSIP/agent-0000003a", "") in new stack
+[2026-12-06 21:59:33.803] VERBOSE[3745][C-0000001e] app_stack.c: Spawn extension (from-agent, srtp_rekey, 1) exited non-zero on 'PJSIP/agent-0000003a'
+[2026-12-06 21:59:33.803] VERBOSE[3745][C-0000001e] app_stack.c: PJSIP/agent-0000003a Internal Gosub(sbc-hdr,addhdr,1(1-1430@172.30.1.11)) complete GOSUB_RETVAL=
+[2026-12-06 21:59:33.804] VERBOSE[3745][C-0000001e] app_dial.c: Called PJSIP/agent
+[2026-12-06 21:59:33.805] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP request (975 bytes) to UDP:172.30.2.30:5060 --->
+INVITE sip:agent@172.30.2.30:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport;branch=z9hG4bKPj8f74d218-c0f3-48a1-b894-8573db6a69b4
+From: "WhatsApp" <sip:caller@172.30.2.20>;tag=e7963168-546c-4bd0-ad81-110656a3b6cb
+To: <sip:agent@172.30.2.30>
+Contact: <sip:asterisk@172.30.2.20:5060>
+Call-ID: 6bbb989f-f7b2-41b6-a604-e3d6c8172fb4
+CSeq: 27338 INVITE
+Allow: OPTIONS, REGISTER, SUBSCRIBE, NOTIFY, PUBLISH, INVITE, ACK, BYE, CANCEL, UPDATE, PRACK, MESSAGE, INFO, REFER
+Supported: 100rel, timer, replaces, norefersub, histinfo
+Session-Expires: 1800
+Min-SE: 90
+X-Orig-Call-ID: 1-1430@172.30.1.11
+Max-Forwards: 70
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Type: application/sdp
+Content-Length:   233
+
+v=0
+o=- 907604626 907604626 IN IP4 172.30.2.20
+s=Asterisk
+c=IN IP4 172.30.2.20
+t=0 0
+m=audio 10088 RTP/AVP 0 101
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=fmtp:101 0-16
+a=ptime:20
+a=maxptime:140
+a=sendrecv
+
+[2026-12-06 21:59:33.805] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP response (401 bytes) from UDP:172.30.2.30:5060 --->
+SIP/2.0 100 Trying
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport=5060;received=172.30.2.20;branch=z9hG4bKPj8f74d218-c0f3-48a1-b894-8573db6a69b4
+Call-ID: 6bbb989f-f7b2-41b6-a604-e3d6c8172fb4
+From: "WhatsApp" <sip:caller@172.30.2.20>;tag=e7963168-546c-4bd0-ad81-110656a3b6cb
+To: <sip:agent@172.30.2.30>
+CSeq: 27338 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:59:33.807] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP response (956 bytes) from UDP:172.30.2.30:5060 --->
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport=5060;received=172.30.2.20;branch=z9hG4bKPj8f74d218-c0f3-48a1-b894-8573db6a69b4
+Call-ID: 6bbb989f-f7b2-41b6-a604-e3d6c8172fb4
+From: "WhatsApp" <sip:caller@172.30.2.20>;tag=e7963168-546c-4bd0-ad81-110656a3b6cb
+To: <sip:agent@172.30.2.30>;tag=b12169c1-25cf-486a-ba27-e3c603d6b1cb
+CSeq: 27338 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Contact: <sip:172.30.2.30:5060>
+Allow: OPTIONS, REGISTER, SUBSCRIBE, NOTIFY, PUBLISH, INVITE, ACK, BYE, CANCEL, UPDATE, PRACK, MESSAGE, INFO, REFER
+Supported: 100rel, timer, replaces, norefersub
+Session-Expires: 1800;refresher=uac
+Require: timer
+Content-Type: application/sdp
+Content-Length:   233
+
+v=0
+o=- 907604626 907604628 IN IP4 172.30.2.30
+s=Asterisk
+c=IN IP4 172.30.2.30
+t=0 0
+m=audio 10414 RTP/AVP 0 101
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=fmtp:101 0-16
+a=ptime:20
+a=maxptime:140
+a=sendrecv
+
+[2026-12-06 21:59:33.807] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP request (449 bytes) to UDP:172.30.2.30:5060 --->
+ACK sip:172.30.2.30:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport;branch=z9hG4bKPj7c8e0b52-0de7-474c-83f8-8fd2a736c390
+From: "WhatsApp" <sip:caller@172.30.2.20>;tag=e7963168-546c-4bd0-ad81-110656a3b6cb
+To: <sip:agent@172.30.2.30>;tag=b12169c1-25cf-486a-ba27-e3c603d6b1cb
+Call-ID: 6bbb989f-f7b2-41b6-a604-e3d6c8172fb4
+CSeq: 27338 ACK
+Max-Forwards: 70
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:59:33.807] VERBOSE[3745][C-0000001e] app_dial.c: PJSIP/agent-0000003a answered PJSIP/wa-sdes-00000039
+[2026-12-06 21:59:33.808] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (1045 bytes) to UDP:172.30.1.5:5060 --->
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 172.30.1.5;rport=5060;received=172.30.1.5;branch=z9hG4bK92aa.386c4a8e7bdb902f93b5d5002e5e893b.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-1430-1-0
+Record-Route: <sip:172.30.1.5:5060;lr;ftag=1430SIPpTag001>
+Call-ID: 1-1430@172.30.1.11
+From: "WhatsApp" <sip:caller@172.30.1.11>;tag=1430SIPpTag001
+To: <sip:srtp_rekey@172.30.1.5>;tag=ea776233-b1de-47f3-afee-b4cb4647b96d
+CSeq: 1 INVITE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Contact: <sip:172.30.1.20:5060>
+Allow: OPTIONS, REGISTER, SUBSCRIBE, NOTIFY, PUBLISH, INVITE, ACK, BYE, CANCEL, UPDATE, PRACK, MESSAGE, INFO, REFER
+Supported: 100rel, timer, replaces, norefersub
+Content-Type: application/sdp
+Content-Length:   302
+
+v=0
+o=- 1 3 IN IP4 172.30.1.20
+s=Asterisk
+c=IN IP4 172.30.1.20
+t=0 0
+m=audio 10766 RTP/SAVP 0 101
+a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:w+8fxVNiLKDrOuC4j52gOyYw/XoPt2SOBmeDO6YM
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=fmtp:101 0-16
+a=ptime:20
+a=maxptime:140
+a=sendrecv
+
+[2026-12-06 21:59:33.808] VERBOSE[3746][C-0000001e] bridge_channel.c: Channel PJSIP/agent-0000003a joined 'simple_bridge' basic-bridge <f4f8023e-defd-4542-8335-b8c52ec32717>
+[2026-12-06 21:59:33.808] VERBOSE[3745][C-0000001e] bridge_channel.c: Channel PJSIP/wa-sdes-00000039 joined 'simple_bridge' basic-bridge <f4f8023e-defd-4542-8335-b8c52ec32717>
+[2026-12-06 21:59:33.809] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (443 bytes) from UDP:172.30.1.5:5060 --->
+ACK sip:172.30.1.20:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.1.5;branch=z9hG4bK92aa.39fed06749e62ea969f91766acd2a5e2.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-1430-1-5
+From: "WhatsApp" <sip:caller@172.30.1.11:5060>;tag=1430SIPpTag001
+To: <sip:srtp_rekey@172.30.1.5:5060>;tag=ea776233-b1de-47f3-afee-b4cb4647b96d
+Call-ID: 1-1430@172.30.1.11
+CSeq: 1 ACK
+Contact: <sip:caller@172.30.1.11:5060>
+Max-Forwards: 69
+Content-Length: 0
+
+
+[2026-12-06 21:59:38.815] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (734 bytes) from UDP:172.30.1.5:5060 --->
+INVITE sip:172.30.1.20:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.1.5;branch=z9hG4bK62aa.bdabbed4713572ad253b83561decc712.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-1430-1-8
+From: "WhatsApp" <sip:caller@172.30.1.11:5060>;tag=1430SIPpTag001
+To: <sip:srtp_rekey@172.30.1.5:5060>;tag=ea776233-b1de-47f3-afee-b4cb4647b96d
+Call-ID: 1-1430@172.30.1.11
+CSeq: 2 INVITE
+Contact: <sip:caller@172.30.1.11:5060>
+Max-Forwards: 69
+Content-Type: application/sdp
+Content-Length:   250
+
+v=0
+o=- 1 2 IN IP4 172.30.1.11
+s=-
+c=IN IP4 172.30.1.11
+t=0 0
+m=audio 20000 RTP/SAVP 0 101
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:UGx1bVR3b0tleUFmdGVyVGhlUmVJbnZpdGUxMjM0
+a=sendrecv
+
+[2026-12-06 21:59:38.815] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (985 bytes) to UDP:172.30.1.5:5060 --->
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 172.30.1.5;rport=5060;received=172.30.1.5;branch=z9hG4bK62aa.bdabbed4713572ad253b83561decc712.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-1430-1-8
+Call-ID: 1-1430@172.30.1.11
+From: "WhatsApp" <sip:caller@172.30.1.11>;tag=1430SIPpTag001
+To: <sip:srtp_rekey@172.30.1.5>;tag=ea776233-b1de-47f3-afee-b4cb4647b96d
+CSeq: 2 INVITE
+Contact: <sip:172.30.1.20:5060>
+Allow: OPTIONS, REGISTER, SUBSCRIBE, NOTIFY, PUBLISH, INVITE, ACK, BYE, CANCEL, UPDATE, PRACK, MESSAGE, INFO, REFER
+Supported: 100rel, timer, replaces, norefersub
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Type: application/sdp
+Content-Length:   302
+
+v=0
+o=- 1 4 IN IP4 172.30.1.20
+s=Asterisk
+c=IN IP4 172.30.1.20
+t=0 0
+m=audio 10766 RTP/SAVP 0 101
+a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:w+8fxVNiLKDrOuC4j52gOyYw/XoPt2SOBmeDO6YM
+a=rtpmap:0 PCMU/8000
+a=rtpmap:101 telephone-event/8000
+a=fmtp:101 0-16
+a=ptime:20
+a=maxptime:140
+a=sendrecv
+
+[2026-12-06 21:59:38.816] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (444 bytes) from UDP:172.30.1.5:5060 --->
+ACK sip:172.30.1.20:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.1.5;branch=z9hG4bK62aa.49a0cc9b7511ff699708c343008de99a.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-1430-1-11
+From: "WhatsApp" <sip:caller@172.30.1.11:5060>;tag=1430SIPpTag001
+To: <sip:srtp_rekey@172.30.1.5:5060>;tag=ea776233-b1de-47f3-afee-b4cb4647b96d
+Call-ID: 1-1430@172.30.1.11
+CSeq: 2 ACK
+Contact: <sip:caller@172.30.1.11:5060>
+Max-Forwards: 69
+Content-Length: 0
+
+
+[2026-12-06 21:59:39.010] VERBOSE[3745][C-0000001e] res_srtp.c: SRTP unprotect failed on SSRC 1428657761 because of authentication failure 10
+[2026-12-06 21:59:42.010] VERBOSE[3745][C-0000001e] res_srtp.c: SRTP unprotect failed on SSRC 1428657761 because of authentication failure 160
+[2026-12-06 21:59:44.283] VERBOSE[20] asterisk.c: Remote UNIX connection
+[2026-12-06 21:59:44.283] VERBOSE[3754] asterisk.c: Remote UNIX connection disconnected
+[2026-12-06 21:59:45.010] VERBOSE[3745][C-0000001e] res_srtp.c: SRTP unprotect failed on SSRC 1428657761 because of authentication failure 160
+[2026-12-06 21:59:45.822] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP request (444 bytes) from UDP:172.30.1.5:5060 --->
+BYE sip:172.30.1.20:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.1.5;branch=z9hG4bK72aa.89bd6eb05ce1478313b9c9d5eb8edabc.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-1430-1-13
+From: "WhatsApp" <sip:caller@172.30.1.11:5060>;tag=1430SIPpTag001
+To: <sip:srtp_rekey@172.30.1.5:5060>;tag=ea776233-b1de-47f3-afee-b4cb4647b96d
+Call-ID: 1-1430@172.30.1.11
+CSeq: 3 BYE
+Contact: <sip:caller@172.30.1.11:5060>
+Max-Forwards: 69
+Content-Length: 0
+
+
+[2026-12-06 21:59:45.823] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP response (449 bytes) to UDP:172.30.1.5:5060 --->
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 172.30.1.5;rport=5060;received=172.30.1.5;branch=z9hG4bK72aa.89bd6eb05ce1478313b9c9d5eb8edabc.0
+Via: SIP/2.0/UDP 172.30.1.11:5060;branch=z9hG4bK-1430-1-13
+Call-ID: 1-1430@172.30.1.11
+From: "WhatsApp" <sip:caller@172.30.1.11>;tag=1430SIPpTag001
+To: <sip:srtp_rekey@172.30.1.5>;tag=ea776233-b1de-47f3-afee-b4cb4647b96d
+CSeq: 3 BYE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:59:45.823] VERBOSE[3745][C-0000001e] bridge_channel.c: Channel PJSIP/wa-sdes-00000039 left 'simple_bridge' basic-bridge <f4f8023e-defd-4542-8335-b8c52ec32717>
+[2026-12-06 21:59:45.823] VERBOSE[3746][C-0000001e] bridge_channel.c: Channel PJSIP/agent-0000003a left 'simple_bridge' basic-bridge <f4f8023e-defd-4542-8335-b8c52ec32717>
+[2026-12-06 21:59:45.823] VERBOSE[3745][C-0000001e] pbx.c: Spawn extension (from-wa, srtp_rekey, 2) exited non-zero on 'PJSIP/wa-sdes-00000039'
+[2026-12-06 21:59:45.823] VERBOSE[3745][C-0000001e] pbx.c: Executing [h@from-wa:1] NoOp("PJSIP/wa-sdes-00000039", "NET01 inbound 1-1430@172.30.1.11") in new stack
+[2026-12-06 21:59:45.823] VERBOSE[3745][C-0000001e] pbx.c: Executing [h@from-wa:2] Dial("PJSIP/wa-sdes-00000039", "PJSIP/agent,30,b(sbc-hdr^addhdr^1(1-1430@172.30.1.11))") in new stack
+[2026-12-06 21:59:45.823] VERBOSE[988] res_pjsip_logger.c: <--- Transmitting SIP request (473 bytes) to UDP:172.30.2.30:5060 --->
+BYE sip:172.30.2.30:5060 SIP/2.0
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport;branch=z9hG4bKPjfa26d51c-2749-40f4-9765-46abdf528377
+From: "WhatsApp" <sip:caller@172.30.2.20>;tag=e7963168-546c-4bd0-ad81-110656a3b6cb
+To: <sip:agent@172.30.2.30>;tag=b12169c1-25cf-486a-ba27-e3c603d6b1cb
+Call-ID: 6bbb989f-f7b2-41b6-a604-e3d6c8172fb4
+CSeq: 27339 BYE
+Reason: Q.850;cause=16
+Max-Forwards: 70
+User-Agent: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
+[2026-12-06 21:59:45.823] VERBOSE[3745][C-0000001e] app_dial.c: Caller hung up before dial.
+[2026-12-06 21:59:45.823] VERBOSE[3745][C-0000001e] pbx.c: Spawn extension (from-wa, h, 2) exited non-zero on 'PJSIP/wa-sdes-00000039'
+[2026-12-06 21:59:45.825] VERBOSE[40] res_pjsip_logger.c: <--- Received SIP response (435 bytes) from UDP:172.30.2.30:5060 --->
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 172.30.2.20:5060;rport=5060;received=172.30.2.20;branch=z9hG4bKPjfa26d51c-2749-40f4-9765-46abdf528377
+Call-ID: 6bbb989f-f7b2-41b6-a604-e3d6c8172fb4
+From: "WhatsApp" <sip:caller@172.30.2.20>;tag=e7963168-546c-4bd0-ad81-110656a3b6cb
+To: <sip:agent@172.30.2.30>;tag=b12169c1-25cf-486a-ba27-e3c603d6b1cb
+CSeq: 27339 BYE
+Server: Asterisk PBX 20.6.0~dfsg+~cs6.13.40431414-2build5
+Content-Length:  0
+
+
